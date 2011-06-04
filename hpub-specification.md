@@ -16,14 +16,12 @@ Is simple for parsers
 
 ## 3. The Spec
 
-An HPub publication is a normal .zip file with ".hpub" extension. Unpacked books are allowed.
-The content format must be HTML5.
-It must contain at least one HTML file with extension "html".
-If more than one HTML file are included, the pagination order must be alphabetical.
-Any HTML file contained in subfolders must be excluded from the pagination order.
-All the assets (CSS, images, JS, ...) must be included in the package and referenced relatively from the HTML5 files.
- 
-
+- An HPub publication is a normal .zip file with ".hpub" extension. Unpacked books are allowed.
+- The content format must be HTML5.
+- It must contain at least one HTML file with extension "html".
+- If more than one HTML file are included, the pagination order must be alphabetical.
+- Any HTML file contained in subfolders must be excluded from the pagination order.
+- All the assets (CSS, images, JS, ...) must be included in the package and referenced relatively from the HTML5 files.
  
 
 Open parts
