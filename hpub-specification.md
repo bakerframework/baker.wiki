@@ -27,12 +27,12 @@ All the assets (CSS, images, JS, ...) must be included in the package and refere
 
 Open parts
 
-Required: Unique referencing protocol (book://)
-Evaluating: manifest + toc files
-Optional: Title (take first page title tag?)
-Optional: Author (take first page meta author tag?)
-Optional: Page size for default CSS selection by the reader
-Optional: cover
-Optional: thumbnails (same name as html files)
-Optional: reading system properties?
+* Required: Unique referencing protocol (book://)
+* Evaluating: manifest + toc files
+* Optional: Title (take first page title tag?)
+* Optional: Author (take first page meta author tag?)
+* Optional: Page size for default CSS selection by the reader
+* Optional: cover
+* Optional: thumbnails (same name as html files)
+* Optional: reading system properties?
  
