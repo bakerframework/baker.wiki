@@ -1,10 +1,13 @@
 Current HPub Draft 0.9 [2010-11-21]
+===================================
 
 1. Abstract
+-----------
 
 The HPub (HTML Publication) standard is a file format designed to release rich content books in a simple and manageable package.
 
 2. The principles
+------------------
 
 We want a digital publishing format that:
 
@@ -14,6 +17,7 @@ Is simple for authors
 Is simple for parsers
 
 3. The Spec
+------------
 
 An HPub publication is a normal .zip file with ".hpub" extension. Unpacked books are allowed.
 The content format must be HTML5.
