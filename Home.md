@@ -18,5 +18,5 @@ Baker relies on the hpub format for books.
 How Tos
 -------
 
-[[Deployment with Testflight]]
-[[App Store Deployment]]
+- [[Deployment with Testflight]]
+- [[App Store Deployment]]
