@@ -13,3 +13,10 @@ About HPUB format
 Baker relies on the hpub format for books.
 
 [[hpub specification]]
+
+
+How Tos
+-------
+
+[[Deployment with Testflight]]
+[[App Store Deployment]]
