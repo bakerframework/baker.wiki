@@ -7,3 +7,4 @@
  * **-baker-page-numbers-color** (_string_, default: `"#FFFFFF"`): Color for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-page-numbers-alpha** (_number_, default: 0.3): Alpha (opacity) for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-vertical-pagination** (_boolean_, default: false): Whether vertical page scrolling should be paginated.
+ * **-baker-rendering** (_string_, default: `"screenshots"`): Possible options are `"screenshot"` and `"three-cards"`, all lowercase. See the page on [Baker rendering modes](https://github.com/Simbul/baker/wiki/Baker-rendering-modes).
