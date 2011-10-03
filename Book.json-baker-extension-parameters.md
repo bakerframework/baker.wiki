@@ -1,1 +1,9 @@
-a
+ * **-baker-background** (_string_, default: `"#000000"`): Background color to be shown before pages are loaded. Not visible when `-baker-background-image-portrait` or `-baker-background-image-landscape` are specified.
+ * **-baker-vertical-bounce** (_boolean_, default: true): Whether a bounce animation should be shown when a vertical scrolling interaction reaches the end of a page.
+ * **-baker-index-height** (_number_, default: null): Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
+ * **-baker-media-autoplay** (_boolean_, default: true): Whether media included in the book pages should be played automatically when the page is loaded (opposite of the [mediaPlaybackRequiresUserAction](http://developer.apple.com/library/ios/#documentation/uikit/reference/UIWebView_Class/Reference/Reference.html#//apple_ref/occ/instp/UIWebView/mediaPlaybackRequiresUserAction) property in the `UIWebView` class).
+ * **-baker-background-image-portrait** (_string_): Path to an image file to be shown as a background before pages are loaded in portrait mode, e.g. `"book/background-portrait.png"`. Please notice the image size should be exactly 768x1024 pixels.
+ * **-baker-background-image-landscape** (_string_): Path to an image file to be shown as a background before pages are loaded in landscape mode, e.g. `"book/background-landscape.png"`. Please notice the image size should be exactly 1024x768 pixels.
+ * **-baker-page-numbers-color** (_string_, default: `"#FFFFFF"`): Color for page numbers (and page titles) to be shown before pages are loaded.
+ * **-baker-page-numbers-alpha** (_number_, default: 0.3): Alpha (opacity) for page numbers (and page titles) to be shown before pages are loaded.
+ * **-baker-vertical-pagination** (_boolean_, default: false): Whether vertical page scrolling should be paginated.
