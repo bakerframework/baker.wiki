@@ -1,37 +1,107 @@
-Current HPub Draft 0.9 [2010-11-21]
+Current HPub Draft 1.0 [2011-10-03]
 ===================================
 
-## 1. Abstract
+### **1. Abstract**
 
 The HPub (HTML Publication) standard is a file format designed to release rich content books in a simple and manageable package.
 
-## 2. The principles
+### **2. The principles**
 
 We want a digital publishing format that:
 
-Allows great designs
-Allows both pixel-perfect and flexible reflowable publications
-Is simple for authors
-Is simple for parsers
+1. Allows great designs
+2. Allows both pixel-perfect and flexible reflowable publications
+3. Is simple for authors
+4. Is simple for parsers
 
-## 3. The Spec
+### **3. The Spec**
 
-- An HPub publication is a normal .zip file with ".hpub" extension. Unpacked books are allowed.
-- The content format must be HTML5.
-- It must contain at least one HTML file with extension "html".
-- If more than one HTML file are included, the pagination order must be alphabetical.
-- Any HTML file contained in subfolders must be excluded from the pagination order.
-- All the assets (CSS, images, JS, ...) must be included in the package and referenced relatively from the HTML5 files.
- 
+0. An HPub publication is a normal **.zip** file with **".hpub"** extension. You can have a non-zipped HPub.
+0. The content format _must_ be **HTML5**.
+0. It _must_ contain a file "book.json", lowercase, following the HPub specifications below.
+0. All the assets (CSS, images, JS, ...) _should_ be included in the package and referenced relatively from the HTML5 files.
 
-Open parts
+### **4. book.json**
 
-* Required: Unique referencing protocol (book://)
-* Evaluating: manifest + toc files
-* Optional: Title (take first page title tag?)
-* Optional: Author (take first page meta author tag?)
-* Optional: Page size for default CSS selection by the reader
-* Optional: cover
-* Optional: thumbnails (same name as html files)
-* Optional: reading system properties?
- 
+The file book.json _must_ be a properly formatted [JSON](http://www.json.org/) file.
+
+An example of the minimal form:
+```
+{
+  "title": "The Study in Scarlet",
+  "author": ["Arthur Conan Doyle"],
+  "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
+  
+  "contents": [
+    "Article-Lorem.html",
+    "Article-Ipsum.html",
+    "Article-Gaium.html",
+    "Article-Sit.html",
+    "Article-Amet.html"
+  ]
+}
+```
+
+An example of the full form:
+```
+{
+  "hpub": 1,
+  "title": "The Study in Scarlet",
+  "author": ["Arthur Conan Doyle"],
+  "creator": ["D. Casali", "M. Colombo", "A. Morandi", "F. Fortes"],
+  "date: "2011-08-23",
+  "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
+  
+  "orientation": "both",
+  "zoomable": false,
+  
+  "-baker-background": "#000000",
+  "-baker-vertical-bounce": true,
+  "-baker-index-bounce": true,
+  "-baker-index-height": 150,
+  "-baker-media-autoplay": true,
+
+  "-treesaver-loopArticles": "true",
+  
+  "contents": [
+    "Book Cover.html",
+    "Book Index.html",
+    {
+        "url": "Front-Article.html",
+        "title": "The Wonders of Hpub",
+        "author": "The community"
+    },
+    "Part1-01.html",
+    "Part1-02.html",
+    "Part1-03.html",
+    "Part1-04.html",
+    "Part1-05.html",
+    "Part1-06.html",
+    "Part1-07.html",
+    "Part2-01.html",
+    "Part2-02.html",
+    "Part2-03.html",
+    "Part2-04.html",
+    "Part2-05.html",
+    "Part2-06.html",
+    "Part2-07.html",
+    "Colophon.html"
+  ]
+}
+```
+
+Required parameters:
+
+# title (string): Title of the publication
+# author (string|array): Author of the publication. Use an array when more than one author is required, in the defined order.
+## If array, each item should be a string containing the name of the author.
+# url (string): Unique identifier of the publication, using the book:// protocol.
+# content (array): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a string containing the filename or an hash 
+
+Optional parameters:
+
+# hpub: 
+
+Extensions:
+
+# Proprietary extensions can be added to the file, prefixed with "-", the name of the platform, "-" and then the name of the property. For example: "-baker-background", "-treesaver-loop-articles", and so on.
