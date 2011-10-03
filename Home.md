@@ -19,7 +19,7 @@ About HPub format
 Baker relies on the hpub format for books.
 
 * [[HPub specification]]
-* [[book protocol]]
+* [[book:// protocol details|book protocol]]
 * [[Book.json Baker extension parameters]]
 
 
