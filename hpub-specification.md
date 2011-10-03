@@ -49,6 +49,7 @@ An example of the full form:
   "title": "The Study in Scarlet",
   "author": ["Arthur Conan Doyle"],
   "creator": ["D. Casali", "M. Colombo", "A. Morandi", "F. Fortes"],
+  "publisher": "Baker Pubs",
   "date": "2011-08-23",
   "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
   
@@ -92,15 +93,21 @@ An example of the full form:
 
 Required parameters:
 
-* title (string): Title of the publication
-* author (string|array): Author of the publication. Use an array when more than one author is required, in the defined order.
-** If array, each item should be a string containing the name of the author.
-* url (string): Unique identifier of the publication, using the book:// protocol.
-* content (array): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a string containing the filename or an hash 
+* *title* (_string_): Title of the publication
+* *author* (_string|array_): Author of the publication. Use an array when more than one author is required, in the defined order.
+** If _array_, each item should be a _string_ containing the name of the author.
+* *url* (_string_): Unique identifier of the publication, using the book:// protocol.
+* *content* (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
+** If file _hash_, it _must_ have at least the "url" item, pointing to the file.
 
 Optional parameters:
 
-* hpub (number, default: 1): Version of the HPub specification.
+* *hpub* (number, default: 1): Version of the HPub specification.
+* *creator* (_string|array_): Creator of the publication. Person that edited and prepared the digital publication itself.
+* *publisher* (_string_): Publisher.
+* *date* (_string_):
+* *orientation* (_string_, default: "both"):
+* *zoomable* (_bool_, default: false):
 
 Extensions:
 
