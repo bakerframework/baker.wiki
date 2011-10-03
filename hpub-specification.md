@@ -110,6 +110,7 @@ Optional parameters:
 * **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be "yyyy-mm-dd" (year, month, day: i.e. "2011-10-03").
 * **orientation** (_string_, default: "both"): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _"both"_, _"portrait"_, _"landscape"_, all lowercase.
 * **zoomable** (_bool_, default: false): Since ebooks can be read on touch devices supporting pinch to zoom, the author might choose to allow zoom of the page, instead of using a specific JavaScript solution.
+* **cover** (_string_): relative path to the location of the PNG file.
 
 Extensions:
 
