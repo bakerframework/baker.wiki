@@ -12,7 +12,7 @@ About HPUB format
 
 Baker relies on the hpub format for books.
 
-[[hpub specification]]
+* [[HPub specification]]
 
 
 How Tos
