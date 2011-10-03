@@ -49,7 +49,7 @@ An example of the full form:
   "title": "The Study in Scarlet",
   "author": ["Arthur Conan Doyle"],
   "creator": ["D. Casali", "M. Colombo", "A. Morandi", "F. Fortes"],
-  "date: "2011-08-23",
+  "date": "2011-08-23",
   "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
   
   "orientation": "both",
@@ -92,16 +92,16 @@ An example of the full form:
 
 Required parameters:
 
-# title (string): Title of the publication
-# author (string|array): Author of the publication. Use an array when more than one author is required, in the defined order.
-## If array, each item should be a string containing the name of the author.
-# url (string): Unique identifier of the publication, using the book:// protocol.
-# content (array): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a string containing the filename or an hash 
+* title (string): Title of the publication
+* author (string|array): Author of the publication. Use an array when more than one author is required, in the defined order.
+** If array, each item should be a string containing the name of the author.
+* url (string): Unique identifier of the publication, using the book:// protocol.
+* content (array): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a string containing the filename or an hash 
 
 Optional parameters:
 
-# hpub: 
+* hpub (number, default: 1): Version of the HPub specification.
 
 Extensions:
 
-# Proprietary extensions can be added to the file, prefixed with "-", the name of the platform, "-" and then the name of the property. For example: "-baker-background", "-treesaver-loop-articles", and so on.
+* Proprietary extensions can be added to the file, prefixed with "-", the name of the platform, "-" and then the name of the property. For example: "-baker-background", "-treesaver-loop-articles", and so on.
