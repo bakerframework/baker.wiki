@@ -114,4 +114,4 @@ Optional parameters:
 
 Extensions:
 
-* Proprietary extensions can be added to the file, prefixed with "-", the name of the platform, "-" and then the name of the property. For example: "-baker-background", "-treesaver-loop-articles", and so on.
+* Proprietary extensions can be added to the file, prefixed with "-", the name of the platform, "-" and then the name of the property. For example: "-baker-background", "-treesaver-loop-articles", and so on. For more examples, see the [Baker extensions](http://github.com/Simbul/baker/wiki/Book.json-baker-extension-parameters).
