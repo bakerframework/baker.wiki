@@ -93,9 +93,10 @@ An example of the full form:
 
 Required parameters:
 
+
 * **title** (_string_): Title of the publication
 * **author** (_string|array_): Author of the publication. Use an array when more than one author is required, in the defined order.
-** If _array_, each item should be a _string_ containing the name of the author.
+ * If _array_, each item should be a _string_ containing the name of the author.
 * **url** (_string_): Unique identifier of the publication, using the book:// protocol.
 * **content** (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
 ** If file _hash_, it _must_ have at least the "url" item, pointing to the file.
@@ -104,6 +105,7 @@ Optional parameters:
 
 * **hpub** (number, default: 1): Version of the HPub specification.
 * **creator** (_string|array_): Creator of the publication. Person that edited and prepared the digital publication itself.
+ * If _array_, each item should be a _string_ containing the name of the author.
 * **publisher** (_string_): Publisher entity.
 * **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be "yyyy-mm-dd" (year, month, day: i.e. "2011-10-03").
 * **orientation** (_string_, default: "both"): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _"both"_, _"portrait"_, _"landscape"_, all lowercase.
