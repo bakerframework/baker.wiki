@@ -1,3 +1,6 @@
+In addition to the standard parameters defined in the [HPub specification](https://github.com/Simbul/baker/wiki/hpub-specification), Baker defines some proprietary parameters.
+
+The parameters (all of which are optional) are:
  * **-baker-background** (_string_, default: `"#000000"`): Background color to be shown before pages are loaded. Not visible when `-baker-background-image-portrait` or `-baker-background-image-landscape` are specified.
  * **-baker-vertical-bounce** (_boolean_, default: true): Whether a bounce animation should be shown when a vertical scrolling interaction reaches the end of a page.
  * **-baker-index-height** (_number_, default: null): Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
