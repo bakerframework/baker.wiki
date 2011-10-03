@@ -5,14 +5,21 @@ To this day, ebooks have been limited by an old standard created in the pre-Kind
 Baker is the first stepping stone to show that we could already be using the powerful HTML5 language
 to create books with real typography, real layouts and high-quality design.
 
+Baker Framework features
+------------------------
+
+Some details about Baker features:
+
+* [[Baker rendering modes]]
 
 
-About HPUB format
+About HPub format
 -----------------
 
 Baker relies on the hpub format for books.
 
 * [[HPub specification]]
+* [[book protocol]]
 * [[Book.json Baker extension parameters]]
 
 
