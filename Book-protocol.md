@@ -1,12 +1,13 @@
 The book:// protocol syntax:
 
 ```
-book://example.org/whatever/whenever/publication.hpub
+book://example.org/whatever/whenever/publication.hpub/filename.html#anchor
 ```
 
 Two great advantages:
 
-* We are able to **uniquely identify** a book: the path is unique, identifies a uniquely owned domain (i.e. "example.org"), a specific path (i.e. "whatever/whenever") and a specific publication (i.e. "publication") and format (i.e. "hpub").
+* We are able to **uniquely identify** a book: the path is unique, identifies a uniquely owned domain (i.e. "example.org"), a specific path (i.e. "whatever/whenever"), a specific publication (i.e. "publication"), format (i.e. "hpub")
+  * Once identified, we can also refer to items from its content: filename (i.e. "filename.html") and anchor (i.e. "#anchor").
 * We are able to **download** a book: the protocol used is the standard HTTP, so you can easily convert book:// in http:// and download the book from that specific location.
 
 Notes:
