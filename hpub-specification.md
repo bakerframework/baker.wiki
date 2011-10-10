@@ -52,6 +52,7 @@ An example of the full form:
   "publisher": "Baker Pubs",
   "date": "2011-08-23",
   "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
+  "cover": "assets/study-in-scarlet.png",
   
   "orientation": "both",
   "zoomable": false,
