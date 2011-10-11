@@ -18,7 +18,10 @@ Notes:
 
 Baker will recognize book:// links from the currently opened book page, and will automatically **download and substitute** the current book with the downloaded one.
 
+There's one extra URL recognized by Baker: ```book://local``` that will go back from a downloaded book to the book contained in the published Baker book.
+
 This will allow:
 
 1. Manual updates of the current book.
-2. The creation of a lightweight version or some kind of shelf that downloads the book you want.
+2. The creation of a lightweight version or some kind of "shelf book" that downloads the book you want (using ```book://local``` to go back to the "shelf book" and download another one).
+3. The creation of chains of books, of downloadable references and so on.
