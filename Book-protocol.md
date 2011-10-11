@@ -13,3 +13,12 @@ Two great advantages:
 Notes:
 
 0. The specific extension can be omitted: in that scenario, the reading software might try to download the extension that is best suited. Baker will download ".hpub" files by default, but the book:// protocol is agnostic so it could point also to a ".epub" version or ".mobi" version or even a pure textual ".html" version.
+
+## Usage in Baker
+
+Baker will recognize book:// links from the currently opened book page, and will automatically **download and substitute** the current book with the downloaded one.
+
+This will allow:
+
+1. Manual updates of the current book.
+2. The creation of a lightweight version or some kind of shelf that downloads the book you want.
