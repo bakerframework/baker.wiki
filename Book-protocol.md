@@ -16,9 +16,9 @@ Notes:
 
 ## Usage in Baker
 
-Baker will recognize book:// links from the currently opened book page, and will automatically **download and substitute** the current book with the downloaded one.
+Baker will recognize book:// links from the currently opened book page, and will automatically **download and opens** the current book with the downloaded one.
 
-There's one extra URL recognized by Baker: ```book://local``` that will go back from a downloaded book to the book contained in the published Baker book.
+There's one extra URL recognized by Baker: ```book://local``` that will go back from a downloaded book to the default book contained in the published Baker app.
 
 This will allow:
 
