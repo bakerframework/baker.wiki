@@ -24,7 +24,7 @@ Notes:
 
 Baker understands `book://` links inside books. When the user clicks on such a link, Baker will automatically **download and open** the book the link points to, replacing the current book with it.
 
-Baker supports a special URL: when clicked, a link pointing to `book://local` will go back from a downloaded book to the default book contained in the published Baker app.
+Baker supports a special URL: when clicked, a link pointing to `book://local` will go back from a downloaded book to the default book originally contained in the published Baker app.
 
 This will allow:
 
