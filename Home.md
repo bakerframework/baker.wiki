@@ -11,6 +11,7 @@ Baker Framework features
 Some details about Baker features:
 
 * [[Baker rendering modes]]
+* [[Managing links and URLs]]
 
 
 About HPub format
