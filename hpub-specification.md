@@ -1,4 +1,4 @@
-Current HPub Draft 1.0 [2011-10-03]
+HPub Specification 1.0 [2011-10-03]
 ===================================
 
 ### **1. Abstract**
