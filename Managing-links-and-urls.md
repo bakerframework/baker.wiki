@@ -13,7 +13,7 @@ There are two different behaviors associated to internal links, based upon the t
 * **the file is a book page**: Baker will scroll the book to the page linked and load its content. If the page linked is the current page Baker will reload the page content.  
 * **the file is not a book page**: Baker will load the content of the file linked inside the current page, replacing its content with the new one.
 
-If an **#anchor** is specified the content of the page will scroll down to the first element with the attributes **id** and **name** that match the anchor. 
+If an `#anchor` is specified the content of the page will scroll down to the first element with the attributes `id` and `name` that match the anchor. 
 
 ### **2. External links**
 
@@ -30,4 +30,14 @@ There are two different behaviors associated to external links, based upon the r
 
 ### **3. Book links**
 
-Coming soon
+These are links to new books, for example:
+
+```
+<a href="book://www.mysite.com/books/new-book.hpub/page.html#anchor">Link to new book</a>
+```
+
+These links are defined by the special `book://` protocol; when a book link is clicked Baker will download and open the linked book, replacing the current one.
+
+If `page.html` is specified and it's a valid page of the new book Baker will automatically open the new book at that page.
+
+If an `#anchor` is specified the content of the page will scroll down to the first element with the attributes `id` and `name` that match the anchor.
