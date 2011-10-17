@@ -38,6 +38,13 @@ These are links to new books, for example:
 
 These links are defined by the special `book://` protocol; when a book link is clicked Baker will download and open the linked book, replacing the current one.
 
-If `page.html` is specified and it's a valid page of the new book Baker will automatically open the new book at that page.
-
+If `page.html` is specified and it's a valid page of the new book Baker will automatically open the new book at that page.  
 If an `#anchor` is specified the content of the page will scroll down to the first element with the attributes `id` and `name` that match the anchor.
+
+Other than standards book links, with the format described above, Baker support a special book URL:
+
+```
+<a href="book://local">Link to bundle book</a>
+```
+
+When clicked in a book different than the bundled one Baker will discard the current book and revert to the original one.
