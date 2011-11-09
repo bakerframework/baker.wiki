@@ -12,6 +12,7 @@ Some details about Baker features:
 
 * [[Baker rendering modes]]
 * [[Managing links and URLs]]
+* [[Newsstand support (iOS5)]]
 
 
 About HPub format
