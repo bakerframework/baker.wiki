@@ -11,5 +11,6 @@ The parameters (all of which are optional) are:
  * **-baker-background-image-landscape** (_string_): Path to an image file to be shown as a background before pages are loaded in landscape mode, e.g. `"book/background-landscape.png"`. Please notice the image size should be exactly 1024x768 pixels.
  * **-baker-page-numbers-color** (_string_, default: `"#FFFFFF"`): Color for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-page-numbers-alpha** (_number_, default: 0.3): Alpha (opacity) for page numbers (and page titles) to be shown before pages are loaded.
+ * **-baker-page-screenshots** (_string_): Path to a folder containing the pre-rendered pages screenshots. The files must be named `screenshot-portrait-0.jpg` for portrait and `screenshot-landscape-0.jpg` for landscape, where '0' is the page number, incremental.
  * **-baker-vertical-pagination** (_boolean_, default: false): Whether vertical page scrolling should be paginated.
  * **-baker-rendering** (_string_, default: `"screenshots"`): Possible options are `"screenshot"` and `"three-cards"`, all lowercase. See the page on [Baker rendering modes](https://github.com/Simbul/baker/wiki/Baker-rendering-modes).
