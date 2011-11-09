@@ -1,14 +1,12 @@
-The development version of Baker supports basic Newsstand integration.
+The development version of Baker supports basic Newsstand integration, showing up your publications from inside Newsstand.
 
-## Technical details
+### Technical details
 
-To enable Newsstand you have to modify first info.plist.
-
-This parameter enabled the app to show up in the Newsstand folder:
+This parameter in info.plist enables the app to show up in the Newsstand folder. Notice that you can edit it from inside the Xcode interface selection info.plist and can be turned off (false or NO) if needed. In iOS 5+ will present the application inside Newsstand, on iOS 4.2- it will present the app as a standard application.
 
     UINewsstandApp = True
 
-This parameter will enable Newsstand background downloads (currently unsupported by Baker):
+This parameter is info-plist will enable Newsstand background downloads (currently unsupported by Baker):
 
     UIBackgroundModes = newsstand-content
 
