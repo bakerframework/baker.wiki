@@ -10,6 +10,7 @@ Baker Framework features
 
 Some details about Baker features:
 
+* [[FAQ]]
 * [[Baker rendering modes]]
 * [[Managing links and URLs]]
 * [[Newsstand support (iOS5)|Newsstand support]]
