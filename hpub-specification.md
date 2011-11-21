@@ -16,9 +16,9 @@ We want a digital publishing format that:
 
 ### **3. The Spec**
 
-1. An HPub publication is a normal **.zip** file with **&amp;quot;.hpub&amp;quot;** extension. You can have a non-zipped HPub.
+1. An HPub publication is a normal **.zip** file with **".hpub"** extension. You can have a non-zipped HPub.
 2. The content format _must_ be **HTML5**.
-3. It _must_ contain a file &amp;quot;book.json&amp;quot;, lowercase, following the HPub specifications below.
+3. It _must_ contain a file "book.json", lowercase, following the HPub specifications below.
 4. All the assets (CSS, images, JS, ...) _should_ be included in the package and referenced relatively from the HTML5 files.
 5. Optionally it should include index.html that will be used as navigation.
 
@@ -101,7 +101,7 @@ Required parameters:
  * If _array_, each item should be a _string_ containing the name of the author.
 * **url** (_string_): Unique identifier of the publication, using the [book:// protocol](https://github.com/Simbul/baker/wiki/Book-protocol).
 * **content** (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
- * If file _hash_, it _must_ have at least the &amp;quot;url&amp;quot; item, pointing to the file.
+ * If file _hash_, it _must_ have at least the "url" item, pointing to the file.
 
 Optional parameters:
 
@@ -109,11 +109,11 @@ Optional parameters:
 * **creator** (_string|array_): Creator of the publication. Person that edited and prepared the digital publication itself.
  * If _array_, each item should be a _string_ containing the name of the author.
 * **publisher** (_string_): Publisher entity.
-* **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be &amp;quot;yyyy-mm-dd&amp;quot; (year, month, day: i.e. &amp;quot;2011-10-03&amp;quot;).
-* **orientation** (_string_, default: `&amp;quot;both&amp;quot;`): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _&amp;quot;both&amp;quot;_, _&amp;quot;portrait&amp;quot;_, _&amp;quot;landscape&amp;quot;_, all lowercase.
+* **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be "yyyy-mm-dd" (year, month, day: i.e. "2011-10-03").
+* **orientation** (_string_, default: `both`): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _"both"_, _"portrait"_, _"landscape"_, all lowercase.
 * **zoomable** (_bool_, default: false): Since ebooks can be read on touch devices supporting pinch to zoom, the author might choose to allow zoom of the page, instead of using a specific JavaScript solution.
 * **cover** (_string_): relative path to the location of the PNG file.
 
 Extensions:
 
-* Proprietary extensions can be added to the file, prefixed with a &amp;quot;dash&amp;quot; character (`-`), the name of the platform, another &amp;quot;dash&amp;quot; and then the name of the property. For example: `-baker-background`, `-treesaver-loop-articles`, and so on. For more examples, see the [Baker extensions](http://github.com/Simbul/baker/wiki/Book.json-baker-extension-parameters).
+* Proprietary extensions can be added to the file, prefixed with a "dash" character (`-`), the name of the platform, another "dash" and then the name of the property. For example: `-baker-background`, `-treesaver-loop-articles`, and so on. For more examples, see the [Baker extensions](http://github.com/Simbul/baker/wiki/Book.json-baker-extension-parameters).
