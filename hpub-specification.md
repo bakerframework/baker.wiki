@@ -16,9 +16,9 @@ We want a digital publishing format that:
 
 ### **3. The Spec**
 
-1. An HPub publication is a normal **.zip** file with **&quot;.hpub&quot;** extension. You can have a non-zipped HPub.
+1. An HPub publication is a normal **.zip** file with **&amp;quot;.hpub&amp;quot;** extension. You can have a non-zipped HPub.
 2. The content format _must_ be **HTML5**.
-3. It _must_ contain a file &quot;book.json&quot;, lowercase, following the HPub specifications below.
+3. It _must_ contain a file &amp;quot;book.json&amp;quot;, lowercase, following the HPub specifications below.
 4. All the assets (CSS, images, JS, ...) _should_ be included in the package and referenced relatively from the HTML5 files.
 5. Optionally it should include index.html that will be used as navigation.
 
@@ -29,16 +29,16 @@ The file book.json _must_ be a properly formatted [JSON](http://www.json.org/) f
 An example of the minimal form:
 ```
 {
-  &quot;title&quot;: &quot;The Study in Scarlet&quot;,
-  &quot;author&quot;: &quot;Arthur Conan Doyle&quot;,
-  &quot;url&quot;: &quot;book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet&quot;,
+  "title": "The Study in Scarlet",
+  "author": "Arthur Conan Doyle",
+  "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
   
-  &quot;contents&quot;: [
-    &quot;Article-Lorem.html&quot;,
-    &quot;Article-Ipsum.html&quot;,
-    &quot;Article-Gaium.html&quot;,
-    &quot;Article-Sit.html&quot;,
-    &quot;Article-Amet.html&quot;
+  "contents": [
+    "Article-Lorem.html",
+    "Article-Ipsum.html",
+    "Article-Gaium.html",
+    "Article-Sit.html",
+    "Article-Amet.html"
   ]
 }
 ```
@@ -46,49 +46,49 @@ An example of the minimal form:
 An example of the full form:
 ```
 {
-  &quot;hpub&quot;: 1,
-  &quot;title&quot;: &quot;The Study in Scarlet&quot;,
-  &quot;author&quot;: [&quot;Arthur Conan Doyle&quot;],
-  &quot;creator&quot;: [&quot;D. Casali&quot;, &quot;M. Colombo&quot;, &quot;A. Morandi&quot;, &quot;F. Fortes&quot;],
-  &quot;publisher&quot;: &quot;Baker Pubs&quot;,
-  &quot;date&quot;: &quot;2011-08-23&quot;,
-  &quot;url&quot;: &quot;book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet&quot;,
-  &quot;cover&quot;: &quot;assets/study-in-scarlet.png&quot;,
+  "hpub": 1,
+  "title": "The Study in Scarlet",
+  "author": ["Arthur Conan Doyle"],
+  "creator": ["D. Casali", "M. Colombo", "A. Morandi", "F. Fortes"],
+  "publisher": "Baker Pubs",
+  "date": "2011-08-23",
+  "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
+  "cover": "assets/study-in-scarlet.png",
   
-  &quot;orientation&quot;: &quot;both&quot;,
-  &quot;zoomable&quot;: false,
+  "orientation": "both",
+  "zoomable": false,
   
-  &quot;-baker-background&quot;: &quot;#000000&quot;,
-  &quot;-baker-vertical-bounce&quot;: true,
-  &quot;-baker-index-bounce&quot;: true,
-  &quot;-baker-index-height&quot;: 150,
-  &quot;-baker-media-autoplay&quot;: true,
+  "-baker-background": "#000000",
+  "-baker-vertical-bounce": true,
+  "-baker-index-bounce": true,
+  "-baker-index-height": 150,
+  "-baker-media-autoplay": true,
 
-  &quot;-treesaver-loopArticles&quot;: &quot;true&quot;,
+  "-treesaver-loopArticles": "true",
   
-  &quot;contents&quot;: [
-    &quot;Book Cover.html&quot;,
-    &quot;Book Index.html&quot;,
+  "contents": [
+    "Book Cover.html",
+    "Book Index.html",
     {
-        &quot;url&quot;: &quot;Front-Article.html&quot;,
-        &quot;title&quot;: &quot;The Wonders of Hpub&quot;,
-        &quot;author&quot;: &quot;The community&quot;
+        "url": "Front-Article.html",
+        "title": "The Wonders of Hpub",
+        "author": "The community"
     },
-    &quot;Part1-01.html&quot;,
-    &quot;Part1-02.html&quot;,
-    &quot;Part1-03.html&quot;,
-    &quot;Part1-04.html&quot;,
-    &quot;Part1-05.html&quot;,
-    &quot;Part1-06.html&quot;,
-    &quot;Part1-07.html&quot;,
-    &quot;Part2-01.html&quot;,
-    &quot;Part2-02.html&quot;,
-    &quot;Part2-03.html&quot;,
-    &quot;Part2-04.html&quot;,
-    &quot;Part2-05.html&quot;,
-    &quot;Part2-06.html&quot;,
-    &quot;Part2-07.html&quot;,
-    &quot;Colophon.html&quot;
+    "Part1-01.html",
+    "Part1-02.html",
+    "Part1-03.html",
+    "Part1-04.html",
+    "Part1-05.html",
+    "Part1-06.html",
+    "Part1-07.html",
+    "Part2-01.html",
+    "Part2-02.html",
+    "Part2-03.html",
+    "Part2-04.html",
+    "Part2-05.html",
+    "Part2-06.html",
+    "Part2-07.html",
+    "Colophon.html"
   ]
 }
 ```
@@ -101,7 +101,7 @@ Required parameters:
  * If _array_, each item should be a _string_ containing the name of the author.
 * **url** (_string_): Unique identifier of the publication, using the [book:// protocol](https://github.com/Simbul/baker/wiki/Book-protocol).
 * **content** (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
- * If file _hash_, it _must_ have at least the &quot;url&quot; item, pointing to the file.
+ * If file _hash_, it _must_ have at least the &amp;quot;url&amp;quot; item, pointing to the file.
 
 Optional parameters:
 
@@ -109,11 +109,11 @@ Optional parameters:
 * **creator** (_string|array_): Creator of the publication. Person that edited and prepared the digital publication itself.
  * If _array_, each item should be a _string_ containing the name of the author.
 * **publisher** (_string_): Publisher entity.
-* **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be &quot;yyyy-mm-dd&quot; (year, month, day: i.e. &quot;2011-10-03&quot;).
-* **orientation** (_string_, default: `&quot;both&quot;`): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _&quot;both&quot;_, _&quot;portrait&quot;_, _&quot;landscape&quot;_, all lowercase.
+* **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be &amp;quot;yyyy-mm-dd&amp;quot; (year, month, day: i.e. &amp;quot;2011-10-03&amp;quot;).
+* **orientation** (_string_, default: `&amp;quot;both&amp;quot;`): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _&amp;quot;both&amp;quot;_, _&amp;quot;portrait&amp;quot;_, _&amp;quot;landscape&amp;quot;_, all lowercase.
 * **zoomable** (_bool_, default: false): Since ebooks can be read on touch devices supporting pinch to zoom, the author might choose to allow zoom of the page, instead of using a specific JavaScript solution.
 * **cover** (_string_): relative path to the location of the PNG file.
 
 Extensions:
 
-* Proprietary extensions can be added to the file, prefixed with a &quot;dash&quot; character (`-`), the name of the platform, another &quot;dash&quot; and then the name of the property. For example: `-baker-background`, `-treesaver-loop-articles`, and so on. For more examples, see the [Baker extensions](http://github.com/Simbul/baker/wiki/Book.json-baker-extension-parameters).
+* Proprietary extensions can be added to the file, prefixed with a &amp;quot;dash&amp;quot; character (`-`), the name of the platform, another &amp;quot;dash&amp;quot; and then the name of the property. For example: `-baker-background`, `-treesaver-loop-articles`, and so on. For more examples, see the [Baker extensions](http://github.com/Simbul/baker/wiki/Book.json-baker-extension-parameters).
