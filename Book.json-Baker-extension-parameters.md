@@ -28,7 +28,7 @@ Whether media included in the book pages should be played automatically when the
 Whether vertical page scrolling should be paginated.
 
 
-### Book extended properties
+### Book extended properties:
 
  * **-baker-index-height** (_number_, default: null):  
 Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
