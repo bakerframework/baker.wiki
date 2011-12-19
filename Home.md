@@ -32,3 +32,8 @@ How Tos
 - [[Take pages screenshots for a Baker book]]
 - [[Deployment with Testflight]]
 - [[App Store Deployment]]
+
+
+Administration pages
+--------------------
+- [Checklist for Release]
