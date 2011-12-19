@@ -36,4 +36,4 @@ How Tos
 
 Administration pages
 --------------------
-- [Checklist for Release]
+- [[Checklist for Release]]
