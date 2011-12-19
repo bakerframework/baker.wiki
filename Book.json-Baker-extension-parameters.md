@@ -12,7 +12,7 @@ Path to an image file to be shown as a background before pages are loaded in lan
 Color for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-page-numbers-alpha** (_number_, default: 0.3):  
 Alpha (opacity) for page numbers (and page titles) to be shown before pages are loaded.
- * **-baker-page-screenshots** (_string_), since 3.1:  
+ * **-baker-page-screenshots** (_string_), since **3.1**:  
 Path to a folder containing the pre-rendered pages screenshots. The files must be named `screenshot-portrait-1.jpg` for portrait and `screenshot-landscape-1.jpg` for landscape, where '1' is the page number, incremental (1, 2, 3, ...).
 
 
