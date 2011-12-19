@@ -1,8 +1,7 @@
-
 ### Tech checklist
 
 1. Download latest commit, clean
-2. Test on simulator
+2. Test on simulator (4.3, 5.0)
 3. Test on iPad
 4. Test on iPad 2
 5. Test on iPhone
