@@ -12,7 +12,7 @@
 5. Test on iPhone
 
 
-### Documentation checklist
+### Website checklist
 
 1. Write changes log (use issue tracker and commits) on readme
 2. Push change log on readme
