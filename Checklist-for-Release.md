@@ -2,6 +2,11 @@
 
 1. Download latest commit, clean
 2. Test on simulator (4.3, 5.0)
+   * Change page by tap and swipe
+   * Scroll and tap to scroll
+   * Download a book
+   * Go back to default book
+   * Double tap to show index, jump ahead using index
 3. Test on iPad
 4. Test on iPad 2
 5. Test on iPhone
