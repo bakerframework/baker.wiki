@@ -1,0 +1,26 @@
+
+### Tech checklist
+
+1. Download latest commit, clean
+2. Test on simulator
+3. Test on iPad
+4. Test on iPad 2
+5. Test on iPhone
+
+
+### Documentation checklist
+
+1. Write changes log (use issue tracker and commits) on readme
+2. Push change log on readme
+3. Prepare ZIP package with new versioning: Baker (be sure to not include "." files)
+4. Prepare ZIP package with new versioning: Baker book example (be sure to not include "." files)
+5. Upload ZIPs
+6. Write new copy for website in staging
+7. Prepare new images for website in staging
+8. Update tutorial
+
+
+### Launch checklist
+
+1. Push changes from staging to production
+2. Spread the love :)
