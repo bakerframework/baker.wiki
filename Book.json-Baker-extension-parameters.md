@@ -12,7 +12,7 @@ Path to an image file to be shown as a background before pages are loaded in lan
 Color for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-page-numbers-alpha** (_number_, default: 0.3):  
 Alpha (opacity) for page numbers (and page titles) to be shown before pages are loaded.
- * **-baker-page-screenshots** (_string_), since **3.1**:  
+ * **-baker-page-screenshots** (_string_) - since **3.1**:  
 Path to a folder containing the pre-rendered pages screenshots. The files must be named `screenshot-portrait-1.jpg` for portrait and `screenshot-landscape-1.jpg` for landscape, where '1' is the page number, incremental (1, 2, 3, ...).
 
 
@@ -34,6 +34,6 @@ Whether vertical page scrolling should be paginated.
 Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
  * **-baker-index-bounce** (_boolean_, default: false):  
 Whether a bounce animation should be shown when a scrolling interaction reaches the end of the page in the index bar.
- * **-baker-start-at-page** (_number_, default: 1):  
+ * **-baker-start-at-page** (_number_, default: 1) - since **3.1**:  
 Defines the starting page of the publication. If the number is negative (-1, -2, ...), the publication will be used is "manga mode" starting at the end and with numbering reversed.
 
