@@ -20,8 +20,9 @@
 4. Prepare ZIP package with new versioning: Baker book example (be sure to not include "." files)
 5. Upload ZIPs
 6. Write new copy for website in staging
-7. Prepare new images for website in staging
-8. Update tutorial
+7. Write new tweet copy for website in staging
+8. Prepare new images for website in staging
+9. Update tutorial
 
 
 ### Launch checklist
