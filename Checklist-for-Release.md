@@ -19,6 +19,7 @@
 3. Prepare ZIP package with new versioning: Baker (be sure to not include "." files)
 4. Prepare ZIP package with new versioning: Baker book example (be sure to not include "." files)
 5. Upload ZIPs
+6. Change all version labels on website (html title, body title, download button, image, text, file)
 6. Write new copy for website in staging
 7. Write new tweet copy for website in staging
 8. Prepare new images for website in staging
