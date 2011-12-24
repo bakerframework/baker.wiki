@@ -13,8 +13,7 @@ Color for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-page-numbers-alpha** (_number_, default: 0.3):  
 Alpha (opacity) for page numbers (and page titles) to be shown before pages are loaded.
  * **-baker-page-screenshots** (_string_) - since **3.1**:  
-Path to a folder containing the pre-rendered pages screenshots. The files must be named `screenshot-portrait-1.jpg` for portrait and `screenshot-landscape-1.jpg` for landscape, where '1' is the page number, incremental (1, 2, 3, ...).
-
+Path to a folder containing the pre-rendered pages screenshots. The files must be named `screenshot-portrait-1.jpg` for portrait and `screenshot-landscape-1.jpg` for landscape, where '1' is the page number, incremental (1, 2, 3, ...). Be sure to provide ALL the screenshots for your book since, if this property is specified and some screenshots are missing, Baker won't generate them.
 
 ### Behaviour properties:
 
