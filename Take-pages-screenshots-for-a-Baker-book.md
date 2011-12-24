@@ -12,4 +12,4 @@ Here's how the trick is done:
 That's it, now you have all the screenshot you need.  
 Delete your app from the simulator and run it again in Xcode: you should see that screenshot aren't taken at runtime anymore, the ones in the folder you specified are being used instead.
 
-NB: Be sure to take **ALL the screenshot needed for your book** since, if a pre-build screenshots folder is specified in book.json, screenshots are taken from there and missing ones won't be rebuilt by Baker.
+NB: Be sure to take and provide Baker **ALL the screenshot for your book** since, if a pre-generated screenshots folder is specified in book.json and some screenshots are missing, Baker won't generate them.
