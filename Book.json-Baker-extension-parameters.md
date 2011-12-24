@@ -19,7 +19,7 @@ Path to a folder containing the pre-rendered pages screenshots. The files must b
 ### Behaviour properties:
 
  * **-baker-rendering** (_string_, default: `"screenshots"`):  
-Possible options are `"screenshot"` and `"three-cards"`, all lowercase. See the page on [Baker rendering modes](https://github.com/Simbul/baker/wiki/Baker-rendering-modes).
+Possible options are `"screenshots"` and `"three-cards"`, all lowercase. See the page on [Baker rendering modes](https://github.com/Simbul/baker/wiki/Baker-rendering-modes).
  * **-baker-vertical-bounce** (_boolean_, default: true):  
 Whether a bounce animation should be shown when a vertical scrolling interaction reaches the end of a page.
  * **-baker-media-autoplay** (_boolean_, default: true):  
