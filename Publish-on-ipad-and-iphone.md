@@ -1,4 +1,3 @@
-
 Baker allows you to publish on the iPad, but if you want to you might want to publish on the iPhone only, or both of them. Doing this is quite simple and requires only two steps.
 
 ## Switch the project to the mode you want
@@ -21,7 +20,7 @@ This option defines on which kind of device the application will run.
 
 Then you have to build the book in order for it to work on the specific device. If you are building for only one device is simple, you just have to prepare the HTML pages to work at that screen size.
 
-Instead, if you are building an Universal application for both iPad and iPhone you need to use some CSS/JavaScript techniques, mostly based on the CSS Media Queries in order to adapt to different screen sizes.
+Instead, if you are building an Universal application for both iPad and iPhone you need to use some CSS/JavaScript techniques, mostly based on the *CSS Media Queries* in order to adapt to different screen sizes. This is by the way the same technique you should use to make your book work both in _portrait and landscape_.
 
 One of the best ways to approach this is to use techniques that falls under the umbrella of Responsive Design.
 
