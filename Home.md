@@ -29,6 +29,7 @@ Baker relies on the hpub format for books.
 How Tos
 -------
 - [Getting started with Baker Framework](http://bakerframework.com/tutorials/basic)
+- [[Publish on iPad and iPhone]]
 - [[Take pages screenshots for a Baker book]]
 - [[Deployment with Testflight]]
 - [[App Store Deployment]]
