@@ -48,3 +48,15 @@ Other than standards book links, with the format described above, Baker support 
 ```
 
 When clicked in a book different than the bundled one Baker will discard the current book and revert to the original one.
+
+### **4. Mail links**
+
+Baker supports the in-app sending of mails using mailto-links like the following ones:
+
+```
+<a href="mailto:user@example.com">Send mail</a>
+<a href="mailto:user@example.com?subject=Hello%20World">Send mail with subject</a>
+<a href="mailto:user@example.com?subject=Hello%20World&body=Foo%20Bar">Send mail with subject and body</a>
+```
+
+When clicked the app will open a modal sheet showing the mail compose window known from other iOS apps.
