@@ -8,11 +8,11 @@ This parameter in info.plist enables the app to show up in the Newsstand folder.
 
     UINewsstandApp = True
 
-This parameter is info-plist will enable Newsstand background downloads (currently unsupported by Baker):
+This parameter inside info-plist will enable Newsstand background downloads (currently unsupported by Baker):
 
     UIBackgroundModes = newsstand-content
 
 
 ## Automatic update implementation
 
-This part is still missing from Baker. If you plan to use Newsstand, please include it to be approved.
+This part is still missing from Baker. If you plan to use Newsstand, please include it for your app to be approved.
