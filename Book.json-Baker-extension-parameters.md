@@ -29,10 +29,12 @@ Whether vertical page scrolling should be paginated.
 
 ### Book extended properties:
 
- * **-baker-index-height** (_number_, default: null):  
+ * **-baker-index-height** (_number_, default: null):
 Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
- * **-baker-index-bounce** (_boolean_, default: false):  
+ * **-baker-index-width** (_number_, default: null) - since **3.2**:
+Width (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
+ * **-baker-index-bounce** (_boolean_, default: false):
 Whether a bounce animation should be shown when a scrolling interaction reaches the end of the page in the index bar.
- * **-baker-start-at-page** (_number_, default: 1) - since **3.1**:  
+ * **-baker-start-at-page** (_number_, default: 1) - since **3.1**:
 Defines the starting page of the publication. If the number is negative (-1, -2, ...), the publication will be used is "manga mode" starting at the end and with numbering reversed.
 
