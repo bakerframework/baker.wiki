@@ -30,9 +30,9 @@ Whether vertical page scrolling should be paginated.
 ### Book extended properties:
 
  * **-baker-index-height** (_number_, default: null):  
-Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
+Height (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page. Note that the index bar will always snap to the bottom side of the viewport.
  * **-baker-index-width** (_number_, default: null) - since **3.2**:  
-Width (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page.
+Width (in pixels) for the index bar. When `null`, the height is automatically set to the height of the `index.html` page. Note that the index bar will always snap to the left side of the viewport.
  * **-baker-index-bounce** (_boolean_, default: false):  
 Whether a bounce animation should be shown when a scrolling interaction reaches the end of the page in the index bar.
  * **-baker-start-at-page** (_number_, default: 1) - since **3.1**:  
