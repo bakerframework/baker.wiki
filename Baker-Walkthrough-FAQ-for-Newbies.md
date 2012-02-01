@@ -5,7 +5,7 @@ Download the Baker E-Book Framework from [http://bakerframework.com/](http://bak
 A good idea is to immediately download the Baker HPub example book as well, “A Study in Scarlet,” by Sherlock Holmes. You can also download Laker, another book example available at [http://www.lakercompendium.com/](http://www.lakercompendium.com/)
 
 ## What is Laker?
-_Laker _is a nicely formatted book that you can use instead of the formatting used in Baker. It also has example code for slideshows, YouTube videos and other things. You can find an entire section on how to use _Laker _here: [http://www.lakercompendium.com/how-to-use/](http://www.lakercompendium.com/how-to-use/)
+Laker is a nicely formatted book that you can use instead of the formatting used in Baker. It also has example code for slideshows, YouTube videos and other things. You can find an entire section on how to use Laker here: [http://www.lakercompendium.com/how-to-use/](http://www.lakercompendium.com/how-to-use/)
 
 ## Ok, I've downloaded all that, now what am I looking at?
 If you open up the Baker folder, you'll notice lots of files with names like “IndexViewControllerTest.h” and “main.m.” Those are the files that Xcode uses, which you can mostly ignore. The important files you need to know are “Baker.xcodeproj” which is the file you open with Xcode, and the folder called “book”
@@ -19,10 +19,10 @@ The book folder is empty because you haven't made your book yet. But if you want
 ## How do I get the example book to work? 
 All you need to do is replace the empty “book” folder in Baker with the “book” folder from the example. The example book doesn't include the Xcode files, in case you’re wondering. 
 
-## Does _Laker _work the same way?
+## Does Laker work the same way?
 Yes, just copy the “book” folder from inside Laker into Baker and replace the old “book” folder. 
 
-## What is that other stuff in the _Laker _folder?
+## What is that other stuff in the Laker folder?
 Those are Photoshop templates to help you design. You can ignore them for now if you're just looking to see what Laker looks like. 
 
 ## How does the book folder work? 
@@ -76,10 +76,10 @@ You can change it in book.json using the  "orientation” parameter. If you look
 "orientation": "landscape",
 
 ## How do I format my book? How do I [insert formatting question here]?
-Most of the formatting in the example book can be changed by fiddling with the CSS files inside the CSS folder inside the book folder. Or you can create your own CSS. If you're unsure how to do something, take a look at the CSS files that are there and guess. Also take a look at _Laker_, which has some fancy formatting already included. 
+Most of the formatting in the example book can be changed by fiddling with the CSS files inside the CSS folder inside the book folder. Or you can create your own CSS. If you're unsure how to do something, take a look at the CSS files that are there and guess. Also take a look at Laker, which has some fancy formatting already included. 
 
 ## I want to take the example files that came with Baker and just “change” them to make my book. Can I do that?
-Sure, that's why its there. But please add a link to Baker inside your app. Baker can only continue as long as its known and supported by the community. If you used any part of _Laker_, a link is REQUIRED. 
+Sure, that's why its there. But please add a link to Baker inside your app. Baker can only continue as long as its known and supported by the community. If you used any part of Laker, a link is REQUIRED. 
 
 
 ## To be answered:
