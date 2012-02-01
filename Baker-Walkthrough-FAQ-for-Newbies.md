@@ -4,8 +4,8 @@
 Download the Baker E-Book Framework from [http://bakerframework.com/](http://bakerframework.com/)
 A good idea is to immediately download the Baker HPub example book as well, “A Study in Scarlet,” by Sherlock Holmes. You can also download Laker, another book example available at [http://www.lakercompendium.com/](http://www.lakercompendium.com/)
 
-## What does Laker do?
-You can find an entire section on how to use Laker here: [http://www.lakercompendium.com/how-to-use/](http://www.lakercompendium.com/how-to-use/)
+## What is Laker?
+_Laker _is a nicely formatted book that you can use instead of the formatting used in Baker. It also has example code for slideshows, YouTube videos and other things. You can find an entire section on how to use _Laker _here: [http://www.lakercompendium.com/how-to-use/](http://www.lakercompendium.com/how-to-use/)
 
 ## Ok, I've downloaded all that, now what am I looking at?
 If you open up the Baker folder, you'll notice lots of files with names like “IndexViewControllerTest.h” and “main.m.” Those are the files that Xcode uses, which you can mostly ignore. The important files you need to know are “Baker.xcodeproj” which is the file you open with Xcode, and the folder called “book”
