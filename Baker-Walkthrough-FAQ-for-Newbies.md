@@ -44,7 +44,7 @@ No. If you were using a previous version of Baker the files had to be in alphabe
 Baker uses a file called book.json to organize everything into the right order. You can find it in the “book” folder.
 
 ## Is book.json important? Does it do more than organize?
-Yes, this file is very important. You can change numerous settings inside book.json that affect how your book displays and the order in which chapters appear. You can also set the author, title, orientations and other settings. See item number 4 on this page:https://github.com/Simbul/baker/wiki/hpub-specification and this page: https://github.com/Simbul/baker/wiki/Book.json-Baker-extension-parameters
+Yes, this file is very important. You can change numerous settings inside book.json that affect how your book displays and the order in which chapters appear. You can also set the author, title, orientations and other settings. In fact, you MUST change these settings before you publish your book. See item number 4 on this page: https://github.com/Simbul/baker/wiki/hpub-specification and this page: https://github.com/Simbul/baker/wiki/Book.json-Baker-extension-parameters
 
 ## If I use the book.json file from the example book in my book, do I need to change anything?
 Yes, you need to replace ALL the Baker information with your own. See the above links
