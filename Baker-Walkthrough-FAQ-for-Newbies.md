@@ -81,10 +81,13 @@ Most of the formatting in the example book can be changed by fiddling with the C
 ## I want to take the example files that came with Baker and just “change” them to make my book. Can I do that?
 Sure, that's why its there. But please add a link to Baker inside your app. Baker can only continue as long as its known and supported by the community. If you used any part of Laker, a link is REQUIRED. 
 
+## Can I use a custom font in Laker?
+check out the Laker website for how to use custom fonts in Laker:
+[http://www.lakercompendium.com/how-to-use/dossiers-grid-and-styles/custom-fonts/](http://www.lakercompendium.com/how-to-use/dossiers-grid-and-styles/custom-fonts/)
 
 ## To be answered:
 How do I give my app a custom icon? It keeps showing up with the Baker icon.
 How do I change the font in Baker? Can I use a custom font? 
-Can I use a custom font in Laker too?
+
 Where can I find fonts? 
 
