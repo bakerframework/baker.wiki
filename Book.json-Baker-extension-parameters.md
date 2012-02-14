@@ -25,6 +25,10 @@ Whether a bounce animation should be shown when a vertical scrolling interaction
 Whether media included in the book pages should be played automatically when the page is loaded (opposite of the [mediaPlaybackRequiresUserAction](http://developer.apple.com/library/ios/#documentation/uikit/reference/UIWebView_Class/Reference/Reference.html#//apple_ref/occ/instp/UIWebView/mediaPlaybackRequiresUserAction) property in the `UIWebView` class).
  * **-baker-vertical-pagination** (_boolean_, default: false):  
 Whether vertical page scrolling should be paginated.
+ * **-baker-page-turn-tap** (_boolean_, default: true) - since **3.2**:  
+Defines if you can tap on the right (or left) side to go forward (or back) by one page.
+ * **-baker-page-turn-swipe** (_boolean_, default: true) - since **3.2**:  
+Defines if you can swipe on the page to go forward (or back) by one page.
 
 
 ### Book extended properties:
@@ -37,4 +41,3 @@ Width (in pixels) for the index bar. When `null`, the width is automatically set
 Whether a bounce animation should be shown when a scrolling interaction reaches the end of the page in the index bar.
  * **-baker-start-at-page** (_number_, default: 1) - since **3.1**:  
 Defines the starting page of the publication. If the number is negative (-1, -2, ...), the publication will be used is "manga mode" starting at the end and with numbering reversed.
-
