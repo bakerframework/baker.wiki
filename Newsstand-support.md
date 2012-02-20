@@ -4,11 +4,21 @@ The progress of this integration is tracked in issue [#100](https://github.com/S
 
 ## Add or remove from Newsstand Folder
 
-The parameter `UINewsstandApp` in the `info.plist` file specifies whether the app will show up in the Newsstand folder. Notice that you can edit it from inside the Xcode interface (inside the Info tab for the main target) and that it can be turned off (setting it to `false` or `NO`) if needed.
+The parameter `UINewsstandApp` in the `info.plist` file specifies whether the app will show up in the Newsstand folder.
 
-On iOS 5+, enabling the parameter will present the application inside Newsstand. On iOS 4.2 (and older) it will present the app as a standard application.
+To activate Newsstand for the app, add the line:
 
     UINewsstandApp = YES
+
+To deactivate Newsstand for the app, add the line:
+
+    UINewsstandApp = NO
+
+Newsstand support is off by default in Baker - as to get approval by Apple it would not be enough to just enable this property.
+
+Notice that you can edit this property from inside the Xcode interface (inside the Info tab for the main target).
+
+Also notice that this will only work on iOS 5+. On iOS 4.2 (and older) the app will be presented as a standard application regardless of the value of the `UINewsstandApp` property.
 
 The following parameter, when specified in the `info.plist` file, will enable Newsstand background downloads (currently unsupported by Baker):
 
