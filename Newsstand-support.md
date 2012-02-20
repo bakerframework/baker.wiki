@@ -18,8 +18,11 @@ Newsstand support is off by default in Baker - as to get approval by Apple it wo
 
 Notice that you can edit this property from inside the Xcode interface (inside the Info tab for the main target).
 
-Also notice that this will only work on iOS 5+. On iOS 4.2 (and older) the app will be presented as a standard application regardless of the value of the `UINewsstandApp` property.
+### Supported versions
 
+This will only work on iOS 5+. On iOS 4.2 (and older) the app will be presented as a standard application regardless of the value of the `UINewsstandApp` property.
+
+### Newsstand background downloads
 The following parameter, when specified in the `info.plist` file, will enable Newsstand background downloads (currently unsupported by Baker):
 
     UIBackgroundModes = newsstand-content
