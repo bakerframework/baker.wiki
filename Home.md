@@ -34,6 +34,7 @@ How Tos
 - [[Take pages screenshots for a Baker book]]
 - [[Deployment with Testflight]]
 - [[App Store Deployment]]
+- [[Adding an Index Bar to your publication]]
 
 
 Administration pages
