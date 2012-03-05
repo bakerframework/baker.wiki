@@ -37,6 +37,11 @@ How Tos
 - [[Adding an Index Bar to your publication]]
 
 
+Extras
+------
+- [[Libraries for Baker]]
+
+
 Administration pages
 --------------------
 - [[Checklist for Release]]
