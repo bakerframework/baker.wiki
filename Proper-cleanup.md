@@ -1,4 +1,4 @@
-Sometimes the app seems not updating, having old data and not being able to recognize the changes you did. Or, it simply behave in a strange way. 
+Sometimes the app seems not updating, having old data and not being able to recognize the changes you did. Or, it is simply behaving in a strange way. 
 
 It's time to do a proper cleanup.
 
