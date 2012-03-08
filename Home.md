@@ -31,6 +31,7 @@ How Tos
 - [Getting started with Baker Framework](http://bakerframework.com/tutorials/basic)
 - [Baker Walkthrough/FAQ for Newbies](https://github.com/Simbul/baker/wiki/Baker-Walkthrough-FAQ-for-Newbies)
 - [[Proper cleanup]] to remove cached images and old data.
+- [[Use Baker JavaScript Events]], to know when the page is visible
 - [[Publish on iPad and iPhone]]
 - [[Take pages screenshots for a Baker book]]
 - [[Deployment with Testflight]]
