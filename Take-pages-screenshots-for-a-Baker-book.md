@@ -7,7 +7,7 @@ Here's how the trick is done:
 4. Navigate through **ALL the pages in ALL the orientations supported by your book** to let Baker take all the screenshots needed
 5. Open Finder --> Go --> Go to Folder... (cmd+shift+g) and type in the path to your application Documents folder (see 3)
 6. Copy the folder **baker-screenshots** and paste it inside your book folder and, if you want, rename it as you see fit
-7. Set the property `-baker-page-screenshots` in your book.json to the name of your screenshot folder
+7. Set the property `-baker-page-screenshots` in your book.json to the name of your screenshot folder (see the page on [Baker extension parameters](https://github.com/Simbul/baker/wiki/Book.json-Baker-extension-parameters) for more info)
 
 That's it, now you have all the screenshot you need.  
 Delete your app from the simulator and run it again in Xcode. You should see that screenshots aren't taken at runtime anymore: the ones in the folder you specified are being used instead.
