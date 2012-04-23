@@ -40,4 +40,4 @@ Width (in pixels) for the index bar. When `null`, the width is automatically set
  * **-baker-index-bounce** (_boolean_, default: false):  
 Whether a bounce animation should be shown when a scrolling interaction reaches the end of the page in the index bar.
  * **-baker-start-at-page** (_number_, default: 1) - since **3.1**:  
-Defines the starting page of the publication. If the number is negative (-1, -2, ...), the publication will be used is "manga mode" starting at the end and with numbering reversed.
+Defines the starting page of the publication. If the number is negative (-1, -2, ...), the publication will be used in "manga mode", i.e. starting at the end and with numbering reversed.
