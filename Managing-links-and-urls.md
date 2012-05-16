@@ -30,6 +30,8 @@ There are two different behaviors associated with external links, based upon the
 
 _NOTE: the parameter is used in Baker and will not be used in the URL to contact the server. In the example above the server will receive only `http://www.external-site.com`._
 
+If you want you can use also the parameter `referrer=Safari` to open the link directly in safari, but please be sure if you're going to do this since it will create an inconvenience in the user flow.
+
 ### **3. Book links**
 
 Book links target an external book, for example:
