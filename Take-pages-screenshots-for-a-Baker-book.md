@@ -1,4 +1,4 @@
-The easiest way to create screenshots for your book when you have the `-baker-rendering` flag set to `screenshot` is to let Baker Framework and iOS Simulator do the dirty work for you.
+The easiest way to create screenshots for your book when you have the `-baker-rendering` flag set to `screenshots` is to let Baker Framework and iOS Simulator do the dirty work for you.
 Here's how the trick is done:
 
 1. Download the latest version of Baker Framework and put all your book files in the book folder
