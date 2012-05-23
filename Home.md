@@ -28,6 +28,7 @@ Baker relies on the hpub format for books.
 
 How Tos
 -------
+- [[It's crashing, exploding or any other issue]] 
 - [Getting started with Baker Framework](http://bakerframework.com/tutorials/basic)
 - [Baker Walkthrough/FAQ for Newbies](https://github.com/Simbul/baker/wiki/Baker-Walkthrough-FAQ-for-Newbies)
 - [[Proper cleanup]] to remove cached images and old data.
