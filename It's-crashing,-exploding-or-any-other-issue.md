@@ -4,10 +4,11 @@ Of course, the idea is that nothing weird should happen and the whole community 
 
 Here's a step-by-step guide that might help you.
 
-1. Check that Baker is the last official released version [on the website](http://bakerframework.com)
-2. Try downloading a clean version from the website and updating just the book, to see if it works.
-3. If it still doesn't work, try testing the MASTER version from GitHub: while it's not considered stable, sometimes it solves the issue.
-4. If it's a problem with the HTML, test if it works on Mobile Safari first.
+1. Do a [[Proper cleanup]]
+2. Check that Baker is the last official released version [on the website](http://bakerframework.com)
+3. Try downloading a clean version from the website and updating just the book, to see if it works.
+4. If it still doesn't work, try testing the MASTER version from GitHub: while it's not considered stable, sometimes it solves the issue.
+5. If it's a problem with the HTML, test if it works on Mobile Safari first.
 
 
 ### No luck... what should I do then?
