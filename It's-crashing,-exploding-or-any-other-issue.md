@@ -1,0 +1,21 @@
+Of course, the idea is that nothing weird should happen and the whole community works to achieve that. But we all know, sometimes problems arise.
+
+### Step by step guide
+
+Here's a step-by-step guide that might help you.
+
+1. Check that Baker is the last official released version [on the website](http://bakerframework.com)
+2. Try downloading a clean version from the website and updating just the book, to see if it works.
+3. If it still doesn't work, try testing the MASTER version from GitHub: while it's not considered stable, sometimes it solves the issue.
+4. If it's a problem with the HTML, test if it works on Mobile Safari first.
+
+
+### No luck... what should I do then?
+
+If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please try to be as detailed as possible, including at least:
+
+1. The Baker version you're using.
+2. Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
+3. Try to explain if it's a problem with Baker or with the page HTML.
+4. Include the full debug log (Xcode -> Debug panel, copy and paste).
+5. Allow a few days to reply. While we are fast - sometimes lightning fast - that's not always the case.
