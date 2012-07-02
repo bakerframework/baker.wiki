@@ -7,7 +7,7 @@
    * Scroll and tap to scroll
    * Download a book
    * Go back to default book
-   * Double tap to show index, jump ahead using index
+   * Double tap to show index, scroll index, jump ahead using index
 4. Test on iPad
 5. Test on iPad 2
 6. Test on iPad 3
