@@ -8,6 +8,7 @@
    * Download a book
    * Go back to default book
    * Double tap to show index, scroll index, jump ahead using index
+   * Open the modal internal browser, go forward one page, go back, close the modal browser
 4. Test on iPad
 5. Test on iPad 2
 6. Test on iPad 3
