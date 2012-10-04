@@ -9,6 +9,7 @@ Here's a step-by-step guide that might help you.
 3. Try downloading a clean version from the website and updating just the book, to see if it works.
 4. If it still doesn't work, try testing the MASTER version from GitHub: while it's not considered stable, sometimes it solves the issue.
 5. If it's a problem with the HTML, test if it works on Mobile Safari first.
+6. Delete the app from the simulator/device and re-run.
 
 
 ### No luck... what should I do then?
