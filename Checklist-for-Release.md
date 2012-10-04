@@ -1,7 +1,7 @@
 ### Tech checklist
 
 1. Download latest commit, clean
-2. Verify "version" and "build" in plist file (push if necessary)
+2. Verify "version" (should be empty) and "build" (should be the current version, e.g. `Baker-321`) in plist file (push if necessary)
 3. Test on simulator (4.3, 5.0)
    * Change page by tap and swipe
    * Scroll and tap to scroll
