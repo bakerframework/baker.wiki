@@ -13,6 +13,7 @@ Some details about Baker features:
 * [[FAQ]]
 * [[Baker rendering modes]]
 * [[Managing links and URLs]]
+* [[Newsstand vs Bundled publications support in Baker 4.0]]
 * [[Newsstand support (iOS5)|Newsstand support]]
 
 
