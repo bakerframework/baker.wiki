@@ -1,7 +1,7 @@
 The Baker shelf supports two modes: 
 
 1. with Newsstand support (default).
-2. without Newsstand.
+2. without Newsstand using bundled publications.
 
 
 ***
