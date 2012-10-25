@@ -1,4 +1,11 @@
-The Baker shelf supports two modes: one with Newsstand support (default) and one without Newsstand.
+The Baker shelf supports two modes: 
+
+1. with Newsstand support (default).
+2. without Newsstand.
+
+
+***
+
 
 Baker supports Newsstand out of the box, so if you need Newsstand you don't need to change anything (other than configuring minor attributes such as `NEWSSTAND_MANIFEST_URL`).
 
