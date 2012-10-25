@@ -38,6 +38,7 @@ How Tos
 - [[Deployment with Testflight]]
 - [[App Store Deployment]]
 - [[Adding an Index Bar to your publication]]
+- [[Removing Newsstand]]
 
 
 Extras
