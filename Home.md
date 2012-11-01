@@ -13,7 +13,6 @@ Some details about Baker features:
 * [[FAQ]]
 * [[Baker rendering modes]]
 * [[Managing links and URLs]]
-* [[Newsstand vs Bundled publications support in Baker 4.0]]
 * [[Newsstand support (iOS5)|Newsstand support]]
 
 
@@ -25,6 +24,14 @@ Baker relies on the hpub format for books.
 * [[HPub 1.0 specification|HPub specification]]
 * [[book:// protocol details|book protocol]]
 * [[Book.json Baker extension parameters]]
+
+
+Shelf and Newsstand
+-------------------
+
+* [[Newsstand vs Bundled publications support in Baker 4.0]]
+* [[Newsstand shelf JSON]]
+
 
 
 How Tos
