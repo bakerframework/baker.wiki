@@ -27,3 +27,5 @@ The format of the JSON is as follows:
   
 ]
 ```
+
+Note that, when Newsstand is enabled, Baker will not display any of the bundled books. In fact, you can delete the `books` folder from the Xcode project entirely.
