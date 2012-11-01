@@ -1,5 +1,7 @@
 To use Newsstand and download books in Baker 4.0 you need to put a JSON file on your server containing the list of the issues you want to make available.
 
+The JSON file URL is specified in `Constants.h` in the constant `NEWSSTAND_MANIFEST_URL`.
+
 The format of the JSON is as follows:
 
 ```
