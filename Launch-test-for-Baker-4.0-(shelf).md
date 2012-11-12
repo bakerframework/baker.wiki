@@ -20,6 +20,7 @@ The most important thing, the reason why we need your help, is because we have t
 2. Prepare the [shelf JSON](https://github.com/Simbul/baker/wiki/Newsstand-shelf-JSON) on the server
 3. Upload the Hpub magazine on the server
 4. Test it. :)
+5. If you find any problem, submit it on the Issue Tracker: https://github.com/Simbul/baker/issues?milestone=8&state=open Remember to add it to an existing issue if it's the same problem you're reporting.
 
 ### Part 2, when it's ready for release
 
