@@ -1,5 +1,4 @@
 
-
 The requirement to be part of the Baker 4.0 launch and help us releasing it is to have a magazine "ready" (or almost ready) to be released on Baker with a shelf and periodic releases. Given the current feature set, this means:
 
 1. The magazine must be **free**, at least at the beginning (we don't support In-App Purchase yet)
@@ -16,7 +15,17 @@ The most important thing, the reason why we need your help, is because we have t
 
 # Getting started with Baker 4.0
 
+## Part 1, until the shelf branch is ready
+
 1. Download the current working version from: https://github.com/Simbul/baker/tree/shelf
 2. Prepare the [shelf JSON](https://github.com/Simbul/baker/wiki/Newsstand-shelf-JSON) on the server
 3. Upload the Hpub magazine on the server
 4. Test it. :)
+
+## Part 2, when it's ready for release
+
+1. Download the release candidate (will be in `master` at this point)
+2. Prepare the [shelf JSON](https://github.com/Simbul/baker/wiki/Newsstand-shelf-JSON) on the server
+3. Upload the Hpub magazine on the server
+4. Test it. :)
+5. **Submit for approval on the Apple App Store** (it's not necessary to make it immediately available, we just need a proof that it passed the Apple approval process).
