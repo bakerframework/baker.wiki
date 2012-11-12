@@ -1,4 +1,3 @@
-
 Baker 4.0 is a big step forward, adding support for shelf (support for multiple publications) and Newsstand (support for Newsstand, background downloads and in the future other Newsstand features). To ensure that the 4.0 release goes well, we'd like to have publishers that test it with us and publish on the App Store, in order to have proof that it gets approved.
 
 ## What are the requirements to participate in the launch
@@ -20,11 +19,12 @@ The most important thing, the reason why we need your help, is because we have t
 
 ### Part 1, until the shelf branch is ready
 
-1. Download the current working version from: https://github.com/Simbul/baker/tree/shelf
-2. Prepare the [shelf JSON](https://github.com/Simbul/baker/wiki/Newsstand-shelf-JSON) on the server
-3. Upload the Hpub magazine on the server
-4. Test it. :)
-5. If you find any problem, submit it on the Issue Tracker: https://github.com/Simbul/baker/issues?milestone=8&state=open Remember to add it to an existing issue if it's the same problem you're reporting.
+1. Contact us to tell you are aiming to be part of the 4.0 launch.
+2. Download the current working version from: https://github.com/Simbul/baker/tree/shelf
+3. Prepare the [shelf JSON](https://github.com/Simbul/baker/wiki/Newsstand-shelf-JSON) on the server
+4. Upload the Hpub magazine on the server
+5. Test it. :)
+6. If you find any problem, submit it on the Issue Tracker: https://github.com/Simbul/baker/issues?milestone=8&state=open Remember to add it to an existing issue if it's the same problem you're reporting.
 
 ### Part 2, when it's ready for release
 
