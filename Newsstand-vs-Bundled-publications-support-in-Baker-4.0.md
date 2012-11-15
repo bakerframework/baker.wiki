@@ -24,7 +24,9 @@ To do this, you have to remove the Newsstand support from your Baker application
  * **Delete** `#define BAKER_NEWSSTAND YES` in `Constants.h` *(you need to delete it, setting it to `NO` will _not_ work)*
  * **Remove** `NewsstandKit.framework` from the list of linked libraries
  * **Remove** the following entries from `Baker-Info.plist`:
-   * `UIBackgroundModes`
-   * `UINewsstandApp`
+   * `UIBackgroundModes` ("Required background modes")
+   * `UINewsstandApp` ("Application presents content in Newsstand")
+
+![Baker-Info.plist](http://d.pr/i/1G2c+)
 
 Once you did this you can add your publications in the `books` folder in Xcode and build the application.
