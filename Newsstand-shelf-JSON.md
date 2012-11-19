@@ -39,6 +39,7 @@ The title of your issue. This is what users will see in the shelf. It should gen
 The publication date for the issue, in the format `YYYY-MM-DD HH:MM:SS`. Note that issues in the shelf will be sorted according to the date (with the most recent ones on top). This property is used internally and it won't be shown to the user.
  * **cover** ( _string_ ):  
 The URL pointing to the cover for the selected issue. This is the cover that will be displayed in the shelf. The image should generally match the cover specified in your [book.json](https://github.com/Simbul/baker/wiki/hpub-specification) (although note that the shelf cover will be stored on your server, while the book.json cover will be stored in the `.hpub` file).
+For best results on iPad, the cover size should be 270x360px.
  * **url** ( _string_ ):  
 The URL pointing to the HPub file containing the issue. Baker will retrieve the issue from this URL every time a user decides to download it.
  * **info** ( _string_ , optional):  
