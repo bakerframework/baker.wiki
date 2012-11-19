@@ -31,17 +31,17 @@ To point Baker to the JSON file, set the `NEWSSTAND_MANIFEST_URL` constant in `C
 
 ### Shelf manifest properties
 
- * **name** (_string_):  
+ * **name** ( _string_ ):  
 A unique identifier for the issue. Note that both Newsstand and Baker rely on this ID, which should be unique and should never change. This property is used internally and it won't be shown to the user.
- * **title** (_string_):  
+ * **title** ( _string_ ):  
 The title of your issue. This is what users will see in the shelf. It should generally match the title specified in your [book.json](https://github.com/Simbul/baker/wiki/hpub-specification).
- * **info** (_string_, optional):  
-Some text that will be displayed below the title, in the shelf. It may be used to provide a summary of the content of an issue.
- * **date** (_string_):  
+ * **date** ( _string_ ):  
 The publication date for the issue, in the format `YYYY-MM-DD HH:MM:SS`. Note that issues in the shelf will be sorted according to the date (with the most recent ones on top). This property is used internally and it won't be shown to the user.
- * **cover** (_URL_):  
+ * **cover** ( _string_ ):  
 The URL pointing to the cover for the selected issue. This is the cover that will be displayed in the shelf. It should generally match the cover specified in your [book.json](https://github.com/Simbul/baker/wiki/hpub-specification).
- * **url** (_URL_):  
+ * **url** ( _string_ ):  
 The URL pointing to the HPub file containing the issue. Baker will retrieve the issue from this URL every time a user decides to download it.
+ * **info** ( _string_ , optional):  
+Some text that will be displayed below the title, in the shelf. It may be used to provide a summary of the content of an issue.
 
 Note that, when Newsstand is enabled, Baker will not display any of the bundled books. In fact, you can delete the `books` folder from the Xcode project entirely.
