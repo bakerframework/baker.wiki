@@ -31,6 +31,7 @@ Shelf and Newsstand
 
 * [[Newsstand vs Bundled publications support in Baker 4.0]]
 * [[Newsstand shelf JSON]]
+* [[Subscription pingback]]
 
 
 
