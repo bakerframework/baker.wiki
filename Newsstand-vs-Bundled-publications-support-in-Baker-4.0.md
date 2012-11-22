@@ -21,7 +21,7 @@ If you don't want to have your application in Newsstand (with all its features) 
 
 To do this, you have to remove the Newsstand support from your Baker application in order for Apple to accept it in the App Store. Here's what you need to do:
 
- * **Delete** `#define BAKER_NEWSSTAND YES` in `Constants.h` *(you need to delete it, setting it to `NO` will _not_ work)*
+ * **Delete** `#define BAKER_NEWSSTAND` in `Constants.h` (you can also comment it out)
  * **Remove** `NewsstandKit.framework` from the list of linked libraries
  * **Remove** the following entries from `Baker-Info.plist`:
    * `UIBackgroundModes` ("Required background modes")
