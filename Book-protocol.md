@@ -1,3 +1,7 @@
+_NOTE: Baker 4.0 does not support the book protocol. Use version 3.2.x instead._
+
+—
+
 The HPub specification defines a `book://` protocol to identify books. Here is an example of the syntax for a book URL:
 
 ```
