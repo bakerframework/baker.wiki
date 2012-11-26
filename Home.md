@@ -10,8 +10,8 @@ How to setup a magazine with Baker 4.0 (in development)
 -------------------------------------------------------
 
 1. Setup your publication
-   * ...with Newsstand: [[here|4.0 Tutorial for Newsstand]].
-   * ...Standalone: [[here|4.0 Tutorial for Standalone]].
+   * ...within Newsstand, [[read here|4.0 Tutorial for Newsstand]] _(supports remote downloads)_.
+   * ...Standalone, [[read here|4.0 Tutorial for Standalone]] _(as a standard application, non-Newsstand)_.
 2. If you have problems, see [[Problems and Debugging]].
 
 
