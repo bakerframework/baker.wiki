@@ -22,8 +22,8 @@ How to setup a magazine with Baker 4.0 (in development)
 * [[Subscription pingback]]
 
 
-Documentation on Baker 3.2.x
-----------------------------
+Documentation on Baker 3.2
+--------------------------
 
 * [[Getting started with Baker Framework 3.2|http://bakerframework.com/tutorials/basic]]
 * [[FAQ]]
