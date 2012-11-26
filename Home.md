@@ -4,40 +4,55 @@ About Baker
 To this day, ebooks have been limited by an old standard created in the pre-Kindle and pre-iPad era.
 Baker is the first stepping stone to show that we could already be using the powerful HTML5 language
 to create books with real typography, real layouts and high-quality design.
+ 
 
-Baker Framework features
-------------------------
+How to setup a magazine with Baker 4.0 (in development)
+-------------------------------------------------------
 
-Some details about Baker features:
-
-* [[FAQ]]
-* [[Baker rendering modes]]
-* [[Managing links and URLs]]
-* [[Newsstand support (iOS5)|Newsstand support]]
-
-
-About HPub format
------------------
-
-Baker relies on the hpub format for books.
-
-* [[HPub 1.0 specification|HPub specification]]
-* [[book:// protocol details|book protocol]]
-* [[Book.json Baker extension parameters]]
+1. First, choose [if you want to have a Newsstand app or a Standalone app](Newsstand vs Bundled publications support in Baker 4.0).
+2. Setup your publication
+   * ...with Newsstand: [here](4.0 Tutorial for Newsstand)
+   * ...Standalone: [here](4.0 Tutorial for Standalone)
+3. If you have problems, see [[Problems and Debugging]]
 
 
-Shelf and Newsstand
--------------------
+### More on Shelf and Newsstand
 
-* [[Newsstand vs Bundled publications support in Baker 4.0]]
 * [[Newsstand shelf JSON]]
 * [[Subscription pingback]]
 
 
+Documentation on Baker 3.2.x
+----------------------------
 
-How Tos
--------
-- [[It's crashing, exploding or any other issue]] 
+* [[FAQ]]
+* [[Newsstand support (iOS5)|Newsstand support]]
+* [[Managing links and URLs]]
+
+
+
+Baker Framework
+---------------
+
+### Features
+
+* [[Baker rendering modes]]
+* [[Book.json Baker extension parameters]]
+
+
+
+### The HPub format
+
+* [[HPub 1.0 specification|HPub specification]]
+* [[book:// protocol details|book protocol]]
+
+
+
+
+
+More How Tos
+------------
+
 - [Getting started with Baker Framework](http://bakerframework.com/tutorials/basic)
 - [Baker Walkthrough/FAQ for Newbies](https://github.com/Simbul/baker/wiki/Baker-Walkthrough-FAQ-for-Newbies)
 - [[Proper cleanup]] to remove cached images and old data.
