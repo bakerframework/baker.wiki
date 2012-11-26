@@ -20,6 +20,7 @@ How to setup a magazine with Baker 4.0 (in development)
 
 * [[Newsstand shelf JSON]]
 * [[Subscription pingback]]
+* [[Difference between Newsstand app and Standalone app|Newsstand vs Bundled publications support in Baker 4.0]]
 
 
 Documentation on Baker 3.2
