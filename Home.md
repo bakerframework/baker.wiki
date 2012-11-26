@@ -25,9 +25,10 @@ How to setup a magazine with Baker 4.0 (in development)
 Documentation on Baker 3.2.x
 ----------------------------
 
-* [[FAQ]]
-* [[Newsstand support (iOS5)|Newsstand support]]
-* [[Managing links and URLs]]
+* [Getting started with Baker Framework 3.2](http://bakerframework.com/tutorials/basic)
+* [FAQ](FAQ)
+* [Newsstand support (iOS5)](Newsstand support)
+* [Managing links and URLs](Managing links and URLs)
 
 
 
@@ -53,7 +54,6 @@ Baker Framework
 More How Tos
 ------------
 
-- [Getting started with Baker Framework](http://bakerframework.com/tutorials/basic)
 - [Baker Walkthrough/FAQ for Newbies](https://github.com/Simbul/baker/wiki/Baker-Walkthrough-FAQ-for-Newbies)
 - [[Proper cleanup]] to remove cached images and old data.
 - [[Use Baker JavaScript Events]], to know when the page is visible
