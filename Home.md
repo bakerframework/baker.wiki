@@ -4,7 +4,8 @@ About Baker
 To this day, ebooks have been limited by an old standard created in the pre-Kindle and pre-iPad era.
 Baker is the first stepping stone to show that we could already be using the powerful HTML5 language
 to create books with real typography, real layouts and high-quality design.
- 
+
+&nbsp; 
 
 How to setup a magazine with Baker 4.0 (in development)
 -------------------------------------------------------
@@ -21,6 +22,7 @@ How to setup a magazine with Baker 4.0 (in development)
 * [[Subscription pingback]]
 * [[Difference between Newsstand app and Standalone app|Newsstand vs Bundled publications support in Baker 4.0]]
 
+&nbsp;
 
 Documentation on Baker 3.2
 --------------------------
@@ -30,7 +32,7 @@ Documentation on Baker 3.2
 * [[Newsstand support (iOS5)|3.2 Newsstand support]]
 * [[How to manage links and URLs|Managing links and URLs]]
 
-
+&nbsp;
 
 Baker Framework
 ---------------
@@ -48,7 +50,7 @@ Baker Framework
 * [[book:// protocol details|book protocol]]
 
 
-
+&nbsp;
 
 
 More How Tos
@@ -69,6 +71,7 @@ Extras
 ------
 - [[Libraries for Baker]]
 
+&nbsp;
 
 Administration pages
 --------------------
