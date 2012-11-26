@@ -9,11 +9,11 @@ to create books with real typography, real layouts and high-quality design.
 How to setup a magazine with Baker 4.0 (in development)
 -------------------------------------------------------
 
-1. First, choose [if you want to have a Newsstand app or a Standalone app](Newsstand vs Bundled publications support in Baker 4.0).
+1. First, choose [[if you want to have a Newsstand app or a Standalone app|Newsstand vs Bundled publications support in Baker 4.0]].
 2. Setup your publication
-   * ...with Newsstand: [here](4.0 Tutorial for Newsstand)
-   * ...Standalone: [here](4.0 Tutorial for Standalone)
-3. If you have problems, see [[Problems and Debugging]]
+   * ...with Newsstand: [[here|4.0 Tutorial for Newsstand]].
+   * ...Standalone: [[here|4.0 Tutorial for Standalone]].
+3. If you have problems, see [[Problems and Debugging]].
 
 
 ### More on Shelf and Newsstand
@@ -25,10 +25,10 @@ How to setup a magazine with Baker 4.0 (in development)
 Documentation on Baker 3.2.x
 ----------------------------
 
-* [Getting started with Baker Framework 3.2](http://bakerframework.com/tutorials/basic)
-* [FAQ](FAQ)
-* [Newsstand support (iOS5)](Newsstand support)
-* [How to manage links and URLs](Managing links and URLs)
+* [[Getting started with Baker Framework 3.2|http://bakerframework.com/tutorials/basic]]
+* [[FAQ]]
+* [[Newsstand support (iOS5)|Newsstand support]]
+* [[How to manage links and URLs|Managing links and URLs]]
 
 
 
