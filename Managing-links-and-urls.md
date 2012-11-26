@@ -1,6 +1,6 @@
 Links in Baker can be divided in three distinct categories: **internal**, **external** and **book**.
 
-### **1. Internal links**
+* **1. Internal links**
 
 Internal links target a single HTML file inside the book folder, for example:
 
@@ -32,7 +32,7 @@ _NOTE: the parameter is used in Baker and will not be used in the URL to contact
 
 If you want you can use also the parameter `referrer=Safari` to open the link directly in safari, but please be sure if you're going to do this since it will create an inconvenience in the user flow.
 
-### **3. Book links**
+### **3. Book links** (3.2 and below only)
 
 Book links target an external book, for example:
 
