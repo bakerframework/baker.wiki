@@ -27,7 +27,7 @@ Documentation on Baker 3.2.x
 
 * [[Getting started with Baker Framework 3.2|http://bakerframework.com/tutorials/basic]]
 * [[FAQ]]
-* [[Newsstand support (iOS5)|Newsstand support]]
+* [[Newsstand support (iOS5)|3.2 Newsstand support]]
 * [[How to manage links and URLs|Managing links and URLs]]
 
 
