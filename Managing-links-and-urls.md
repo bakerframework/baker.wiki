@@ -1,6 +1,9 @@
 Links in Baker can be divided in three distinct categories: **internal**, **external** and **book**.
 
-* **1. Internal links**
+
+&nbsp;
+
+## Internal Links
 
 Internal links target a single HTML file inside the book folder, for example:
 
@@ -15,7 +18,10 @@ There are two different behaviors associated to internal links, based upon the t
 
 If an `#anchor` is specified, the content of the page will scroll down (or up) to the first element with an `id` or `name` attribute that matches the anchor.
 
-### **2. External links**
+
+&nbsp;
+
+## External links
 
 External links target an external HTML page, for example:
 
@@ -25,14 +31,32 @@ External links target an external HTML page, for example:
 
 There are two different behaviors associated with external links, based upon the `referrer` query parameter:
 
-* **the `referrer` attribute is specified and it is equal to `Baker`**: Baker will open the linked page in Safari Mobile.  
+* **the `referrer` attribute is specified and it is equal to `Baker`**: Baker will open the linked page in Mobile Safari.  
 * **the `referrer` attribute is not specified or it is different from `Baker`**: Baker will load the content of the linked page inside the current page, replacing its content with the new one.
 
 _NOTE: the parameter is used in Baker and will not be used in the URL to contact the server. In the example above the server will receive only `http://www.external-site.com`._
 
-If you want you can use also the parameter `referrer=Safari` to open the link directly in safari, but please be sure if you're going to do this since it will create an inconvenience in the user flow.
+If you want you can use also the parameter `referrer=Safari` to open the link directly in Mobile Safari, but please be sure if you're going to do this since it will create an inconvenience in the user flow.
 
-### **3. Book links** (3.2 and below only)
+
+&nbsp;
+
+## Mail links
+
+Baker supports the in-app sending of mails using mailto-links like the following ones:
+
+```
+<a href="mailto:user@example.com">Send mail</a>
+<a href="mailto:user@example.com?subject=Hello%20World">Send mail with subject</a>
+<a href="mailto:user@example.com?subject=Hello%20World&body=Foo%20Bar">Send mail with subject and body</a>
+```
+
+When one of these links is clicked, the app will open a modal sheet showing the standard iOS mail composer window.
+
+
+&nbsp;
+
+## Book links (3.2 and below only)
 
 Book links target an external book, for example:
 
@@ -52,15 +76,3 @@ Other than standards book links, with the format described above, Baker supports
 ```
 
 When clicked in a book different than the bundled one, Baker will discard the current book and revert to the original one.
-
-### **4. Mail links**
-
-Baker supports the in-app sending of mails using mailto-links like the following ones:
-
-```
-<a href="mailto:user@example.com">Send mail</a>
-<a href="mailto:user@example.com?subject=Hello%20World">Send mail with subject</a>
-<a href="mailto:user@example.com?subject=Hello%20World&body=Foo%20Bar">Send mail with subject and body</a>
-```
-
-When one of these links is clicked, the app will open a modal sheet showing the standard iOS mail composer window.
