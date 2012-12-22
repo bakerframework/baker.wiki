@@ -8,6 +8,13 @@
    * Change page by tap and swipe
    * Scroll and tap to scroll
    * Download a book
+   * Issue download failure scenarios
+      * Disable the internet connection
+      * Try downloading an issue
+      * Close the simulator
+      * Restore the internet connection
+      * Reopen Baker in the simulator
+      * The issue should resume downloading / have been downloaded already
    * Go back to default book
    * Double tap to show index, scroll index, jump ahead using index
    * Open the modal internal browser, go forward one page, go back, close the modal browser
