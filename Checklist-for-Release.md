@@ -8,6 +8,13 @@
    * Change page by tap and swipe
    * Scroll and tap to scroll
    * Download a book
+   * Shelf download failure scenarios
+      * Disable the internet connection
+      * On a clean build, Baker should notify of missing internet connection
+      * Restore the internet connection
+      * Refresh
+      * Disable the internet connection
+      * Refresh: cached shelf JSON should be used
    * Issue download failure scenarios
       * Disable the internet connection
       * Try downloading an issue
