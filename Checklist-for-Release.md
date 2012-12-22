@@ -2,7 +2,9 @@
 
 1. Download latest commit, clean
 2. Verify "version" (should be empty) and "build" (should be the current version, e.g. `Baker-321`) in plist file (push if necessary)
-3. Test on simulator (4.3, 5.0, 6.0)
+3. Test Standalone support
+4. Test Newsstand support
+5. Test on simulator (4.3, 5.0, 6.0)
    * Change page by tap and swipe
    * Scroll and tap to scroll
    * Download a book
@@ -11,10 +13,10 @@
    * Open the modal internal browser, go forward one page, go back, close the modal browser
    * Rotate the device from portrait to landscape and vice-versa
    * Rotate the device when the index bar is open, close it, rotate again
-4. Test on iPad
-5. Test on iPad 2
-6. Test on iPad 3
-7. Test on iPhone
+6. Test on iPad
+7. Test on iPad 2
+8. Test on iPad 3
+9. Test on iPhone
 
 
 ### Website checklist
