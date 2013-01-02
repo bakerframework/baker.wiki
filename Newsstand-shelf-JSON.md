@@ -1,7 +1,7 @@
-To use Newsstand and make books/issues available for download in Baker 4.0 you need to put a JSON file on your server containing the list of the issues you want to make available (shelf manifest).
+To use Newsstand and make books/issues available for download in Baker 4.0 you need to put the **shelf manifest**, a JSON file on your server containing the list of the issues you want to make available.
 Note that this is not the same as the JSON file containing your book info (book/issue manifest).
 
-To point Baker to the JSON file, set the `NEWSSTAND_MANIFEST_URL` constant in `Constants.h` to the URL of the manifest, e.g. `http://example.com/books.json`.
+To point Baker to the JSON file, set the `NEWSSTAND_MANIFEST_URL` constant in `Constants.h` to the URL of the manifest, e.g. `http://example.com/shelf.json`.
 
 ### Shelf manifest example
 
