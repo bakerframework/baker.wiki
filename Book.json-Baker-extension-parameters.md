@@ -24,7 +24,7 @@ Whether a bounce animation should be shown when a vertical scrolling interaction
  * **-baker-media-autoplay** (_boolean_, default: true):  
 Whether media included in the book pages should be played automatically when the page is loaded (opposite of the [mediaPlaybackRequiresUserAction](http://developer.apple.com/library/ios/#documentation/uikit/reference/UIWebView_Class/Reference/Reference.html#//apple_ref/occ/instp/UIWebView/mediaPlaybackRequiresUserAction) property in the `UIWebView` class).
  * **-baker-vertical-pagination** (_boolean_, default: false):  
-Whether vertical page scrolling should be paginated.
+Whether vertical page scrolling should be paginated in the whole publication. Since **4.1** this setting can be overridden on a per-page basis by adding the tag `<meta name="paged" content="YES">` inside the `<head>` tag of the HTML file.
  * **-baker-page-turn-tap** (_boolean_, default: true) - since **3.2**:  
 Defines if you can tap on the right (or left) side to go forward (or back) by one page.
  * **-baker-page-turn-swipe** (_boolean_, default: true) - since **3.2**:  
