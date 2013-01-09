@@ -7,8 +7,8 @@ to create books with real typography, real layouts and high-quality design.
 
 &nbsp; 
 
-How to setup a magazine with Baker 4.0 (in development)
--------------------------------------------------------
+How to setup a magazine with Baker 4.0
+--------------------------------------
 
 1. Setup your publication
    * ...within Newsstand, [[read here|4.0 Tutorial for Newsstand]] _(supports remote downloads)_.
