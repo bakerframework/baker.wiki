@@ -1,4 +1,4 @@
-_NOTE: Baker 4.0 does not support the book protocol. Use version 3.2.x instead._
+_NOTE: Baker 4.0 does not support the book protocol for downloads. Use version 3.2.x instead._
 
 —
 
