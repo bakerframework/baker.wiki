@@ -66,7 +66,7 @@ More How Tos
 - [[App Store Deployment]]
 - [[Adding an Index Bar to your publication]]
 - [[Newsstand vs Bundled publications support in Baker 4.0]]
-
+- [[Known glitches and solutions]]
 
 Extras
 ------
