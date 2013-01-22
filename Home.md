@@ -65,6 +65,7 @@ More How Tos
 - [[Deployment with Testflight]]
 - [[App Store Deployment]]
 - [[Adding an Index Bar to your publication]]
+- [[Add a new localization]]
 - [[Newsstand vs Bundled publications support in Baker 4.0]]
 - [[Known glitches and solutions]]
 
