@@ -2,31 +2,33 @@
 
 Since version 4.0, Baker has a shelf that supports two modes: 
 
-1. with Newsstand support (default).
-2. without Newsstand using bundled publications.
+1. Newsstand mode (default)
+2. Standalone mode
 
 &nbsp;
 
 
 # Mode 1: Newsstand (default)
 
-By default Baker 4.0 uses Newsstand. It works out of the box in this way.  
-This means that the constant `NEWSSTAND_MANIFEST_URL` in `Constants.h` is present.
+Out of the box, Baker 4.0 is configured to use Newsstand.
 
-&nbsp;
+What you get with Newsstand mode:
 
-# Mode 2: Bundled (without Newsstand)
+* You can publish new issues without having to submit your App for review again
+* You can get paid for issues through In-App Purchase
+* Your App is included in the special Newsstand folder
+* Your App's icon is automatically set to the cover of the most recently downloaded issue
 
-If you don't want to have your application in Newsstand (with all its features) then Baker 4.0 supports bundled publications as well.
+To setup Baker in Newsstand mode, follow the [[4.0 tutorial for Newsstand]]
 
-To do this, you have to remove the Newsstand support from your Baker application in order for Apple to accept it in the App Store. Here's what you need to do:
+# Mode 2: Standalone (without Newsstand)
 
- * **Delete** `#define BAKER_NEWSSTAND` in `Constants.h` (you can also comment it out)
- * **Remove** `NewsstandKit.framework` from the list of linked libraries
- * **Remove** the following entries from `Baker-Info.plist`:
-   * `UIBackgroundModes` ("Required background modes")
-   * `UINewsstandApp` ("Application presents content in Newsstand")
+If you don't want to use Newsstand, Baker 4.0 supports a Standalone mode with bundled publications.
 
-![Baker-Info.plist](http://d.pr/i/1G2c+)
+What you get with Standalone mode:
 
-Once you did this you can add your publications in the `books` folder in Xcode and build the application.
+* You don't need a server to host your publications (your App will be self-contained)
+* You don't have to periodically publish new issues (as required by Newsstand)
+* You don't have to configure Newsstand in iTunes Connect
+
+To setup Baker in Standalone mode, follow the [[4.0 tutorial for Standalone]]
