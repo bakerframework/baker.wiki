@@ -7,10 +7,11 @@ Here's a step-by-step guide that might help you.
 1. Do a [[Proper cleanup]]
 2. Check that Baker is the last official released version [on the website](http://bakerframework.com)
 3. Check that you're using the latest version of XCode.
-4. Try downloading a clean version from the website and updating just the book, to see if it works.
+4. Try downloading a clean version from the website and updating just the publication, to see if it works.
 5. If it still doesn't work, try testing the MASTER version from GitHub: while it's not considered stable, sometimes it solves the issue.
-6. If it's a problem with the HTML, test if it works on Mobile Safari first.
-7. Delete the app from the simulator/device and re-run.
+6. If you are using Newsstand mode and books don't show up, check `shelf.json` with [JSONLint](http://jsonlint.com/).
+7. If it's a problem with the HTML, test if it works on Mobile Safari first.
+8. Delete the app from the simulator/device and re-run.
 
 
 ### No luck... what should I do then?
