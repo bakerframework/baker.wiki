@@ -61,3 +61,6 @@ Response example
 ```
 {'com.example.MyBook.jan2013': true, 'com.example.MyBook.feb2013': false, 'com.example.MyBook.mar2013': true}
 ```
+
+Note that the response should take into account both single purchases and subscriptions, either currently valid or active in the past.
+Users tend to expect to be able to download content that was available to them as part of a subscription, even if they're not subscribed anymore.
