@@ -31,7 +31,7 @@ External links target an external HTML page, for example:
 
 There are two different behaviors associated with external links, based upon the `referrer` query parameter:
 
-* **the `referrer` attribute is specified and it is equal to `Baker`**: Baker will open the linked page in Mobile Safari.  
+* **the `referrer` attribute is specified and it is equal to `Baker`**: Baker will open the linked page in the modal internal browser.  
 * **the `referrer` attribute is not specified or it is different from `Baker`**: Baker will load the content of the linked page inside the current page, replacing its content with the new one.
 
 _NOTE: the parameter is used in Baker and will not be used in the URL to contact the server. In the example above the server will receive only `http://www.external-site.com`._
