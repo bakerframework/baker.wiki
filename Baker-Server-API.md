@@ -49,15 +49,18 @@ The call is a `POST` with a body containing a JSON listing the product IDs Baker
 The response should be a JSON hash containing the list of requested issues and a boolean value for each of them (true = purchased, false = not purchased).
 
 ```
-POST <SERVER_URL>/<APPLICATION_ID>/<USER_ID>/purchased
+POST <SERVER_URL>/purchased
 ```
 
-Request example
+Request parameters
+* `app_id` (required)
+* `user_id` (required)
+* `issues` (required)
 ```
 ['com.example.MyBook.jan2013', 'com.example.MyBook.feb2013', 'com.example.MyBook.mar2013']
 ```
 
-Response example
+Response body example
 ```
 {'com.example.MyBook.jan2013': true, 'com.example.MyBook.feb2013': false, 'com.example.MyBook.mar2013': true}
 ```
