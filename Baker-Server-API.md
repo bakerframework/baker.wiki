@@ -57,12 +57,15 @@ Request parameters
 * `user_id` (required)
 * `issues` (required)
 ```
-['com.example.MyBook.jan2013', 'com.example.MyBook.feb2013', 'com.example.MyBook.mar2013']
+["com.example.MyBook.jan2013", "com.example.MyBook.feb2013", "com.example.MyBook.mar2013"]
 ```
 
 Response body example
 ```
-{'com.example.MyBook.jan2013': true, 'com.example.MyBook.feb2013': false, 'com.example.MyBook.mar2013': true}
+{
+  "issues": {"com.example.MyBook.jan2013": true, "com.example.MyBook.feb2013": false, "com.example.MyBook.mar2013": true},
+  "subscribed": false
+}
 ```
 
 Note that the response should take into account both single purchases and subscriptions, either currently valid or active in the past.
