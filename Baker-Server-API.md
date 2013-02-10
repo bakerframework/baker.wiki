@@ -56,12 +56,12 @@ Request parameters
 * `app_id` (required)
 * `user_id` (required)
 * `issues` (required)
-```
+```json
 ["com.example.MyBook.jan2013", "com.example.MyBook.feb2013", "com.example.MyBook.mar2013"]
 ```
 
 Response body example
-```
+```json
 {
   "issues": {"com.example.MyBook.jan2013": true, "com.example.MyBook.feb2013": false, "com.example.MyBook.mar2013": true},
   "subscribed": false
