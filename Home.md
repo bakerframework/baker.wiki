@@ -50,6 +50,7 @@ Baker Framework
 
 * [[HPub 1.0 specification|HPub specification]]
 * [[book:// protocol details|book protocol]]
+* [[How to package an HPub]]
 
 
 &nbsp;
