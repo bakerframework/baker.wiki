@@ -17,8 +17,9 @@ How to setup a magazine with Baker 4.0
 3. If you have problems, see [[Problems and Debugging]].
 
 
-### More on Shelf and Newsstand
+### More on Baker 4.0, shelf and Newsstand
 
+* [[How to package an HPub]]
 * [[Newsstand shelf JSON]]
 * [[Subscription pingback]]
 * [[Issue cover displayed in Newsstand]]
