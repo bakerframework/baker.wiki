@@ -66,9 +66,8 @@ This is mainly used for auto-renewable subscriptions. Although Baker is used to 
 
 Baker calls the server to get a list of the purchased issues and determines which issues to unlock based on the response. Unlocked issues will be displayed as "purchased" and it will be possible for the user to download them. All the remaining issues will show their price and the user will have to buy them before she can download them.
 
-The call is a `POST` with a JSON list of product IDs Baker needs to know the state of.
-The response should be a JSON hash containing:
-* the list of requested issues and a boolean value for each of them (true = purchased, false = not purchased)
+The call is a `POST` request. The response should be a JSON hash containing:
+* the list of purchased issues
 * the current subscription status (true = subscribed, false = not subscribed)
 
 ```
@@ -79,16 +78,12 @@ POST <PURCHASES_URL>
 
 * `app_id` (required)
 * `user_id` (required)
-* `issues` (required)
-```json
-["com.example.MyBook.jan2013", "com.example.MyBook.feb2013", "com.example.MyBook.mar2013"]
-```
 
 **Response body example**
 
 ```json
 {
-  "issues": {"com.example.MyBook.jan2013": true, "com.example.MyBook.feb2013": false, "com.example.MyBook.mar2013": true},
+  "issues": ["com.example.MyBook.jan2013", "com.example.MyBook.feb2013", "com.example.MyBook.mar2013"],
   "subscribed": false
 }
 ```
