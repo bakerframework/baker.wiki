@@ -1,4 +1,3 @@
-
 &nbsp;
 
 Preparing the Publication
@@ -16,7 +15,7 @@ Package
 
 When your publication is ready and tested in Mobile Safari, you have to wrap it up into a nice package to include it in Baker.
 
-1. Create a folder and copy all your publication files into that. All the HTML files and book assets must be in the folder, no file outside the folder will be seen by Baker.
+1. Create a folder and copy all your publication files into that. All the HTML files and book assets must be in the folder, no file outside the folder will be seen by Baker. Subdirectories are ok, as in any microsite.
 2. Create a file called `book.json`, with all the parameters required for Baker to display your book correctly. This file is known as a manifest and it must conform to the HPub standard. For a complete explanation of all the parameters, [read here](hpub specification).
 3. (Optional) If you need a more advanced customization, there are also some extra parameters specific for Baker that you can find [here](Book.json Baker extension parameters).
 
