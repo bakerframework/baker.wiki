@@ -61,7 +61,7 @@ After each In-App Purchase, Baker will call this API endpoint to send the transa
 
 Implementations should make sure the operation is [idempotent](http://en.wikipedia.org/wiki/Idempotence), as it is quite usual to receive the same receipt more than once (e.g. when an existing purchase is restored).
 
-When calling this endpoint, Baker will send a `POST` request to the URL specified in the `PURCHASE_CONFIRMATION_URL` constant. The request will include the transaction receipt for the purchase encoded in base64. No data is needed in the response from the server.
+When calling this endpoint, Baker will send a `POST` request to the URL specified in the `PURCHASE_CONFIRMATION_URL` constant. The request will include the transaction receipt for the purchase encoded in base64. It will also include the purchase type. No data is needed in the response from the server.
 
 ```
 POST <PURCHASE_CONFIRMATION_URL>
@@ -71,6 +71,8 @@ POST <PURCHASE_CONFIRMATION_URL>
 
 * `app_id` (required)
 * `user_id` (required)
+* `receipt_data` (required): the App Store receipt, encoded in base64
+* `type` (required): the purchase type, either `issue`, `free-subscription` or `auto-renewable-subscription`
 
 **Response body example**
 
