@@ -58,6 +58,7 @@ After each In-App Purchase, Baker will call this API endpoint to send the transa
 * a single issue has been purchased
 * a subscription (either free or auto-renewable) has been purchased
 * a user restores her purchases
+
 Implementations should make sure the operation is [idempotent](http://en.wikipedia.org/wiki/Idempotence), as it is quite usual to receive the same receipt more than once (e.g. when an existing purchase is restored).
 
 When calling this endpoint, Baker will send a `POST` request to the URL specified in the `PURCHASE_CONFIRMATION_URL` constant. The request will include the transaction receipt for the purchase encoded in base64. No data is needed in the response from the server.
