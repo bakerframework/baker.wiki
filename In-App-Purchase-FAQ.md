@@ -15,3 +15,7 @@ Also, make sure you never remove the ID of a product a user may have purchased. 
 ## My app does not display the "Restore Purchases" button
 
 Make sure that your shelf contains at least an issue with a valid product ID.
+
+## An issue in the shelf is stuck on "updating price"
+
+Check the log for `Invalid product identifier` errors and see the relevant FAQ for more info.
