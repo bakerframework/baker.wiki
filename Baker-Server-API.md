@@ -84,12 +84,12 @@ This endpoint MUST be implemented if you're using In-App Purchases and Auto-rene
 
 Baker will call this API endpoint to get a list of purchased issues and whether the user has an active subscription or not. Baker will unlock for download all purchased issues.
 
-When calling this endpoint, Baker will send a `POST` request to the URL specified in the `PURCHASES_URL` constant. The response should be a JSON hash containing:
+When calling this endpoint, Baker will send a `GET` request to the URL specified in the `PURCHASES_URL` constant. The response should be a JSON hash containing:
 * a list of product IDs for all purchased issues
 * the current subscription status (true = subscribed, false = not subscribed)
 
 ```
-POST <PURCHASES_URL>
+GET <PURCHASES_URL>
 ```
 
 **Request parameters**
