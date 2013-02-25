@@ -1,6 +1,8 @@
 Using Baker is simple and even if there are some technicalities involved, it's doable with just basic technical knowledge.
 
-This tutorial assumes that you choose the Newsstand publication support in Baker and want to sell issues and auto-renewable subscriptions.
+This tutorial assumes that you choose the Newsstand publication support in Baker want to sell issues and provide auto-renewable subscriptions.
+
+If your app only provides free issues, see [[4.0 tutorial for Newsstand]].
 
 
 ***
@@ -37,12 +39,12 @@ To sell an issue, you need to create a corresponding non-consumable product in [
 
 ### CREATE SUBSCRIPTIONS ON ITUNES CONNECT
 
-To meet the App Store requirements for a Newsstand app, you **must** provide a [subscription](http://developer.apple.com/library/mac/#documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/14_Newsstand/Newsstand.html). As for the issues, you can create one on [iTunes Connect](http://itunesconnect.apple.com).
+To meet the App Store requirements for a Newsstand app, you **must** provide a [subscription](http://developer.apple.com/library/mac/#documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/14_Newsstand/Newsstand.html). You can create one on [iTunes Connect](http://itunesconnect.apple.com), similarly to what you did for issues.
 
-2. From the iTunes Connect page for your application, select _Manage In App Purchases_.
-3. Click the _Create New_ button.
-4. Select _Auto-Renewable Subscriptions_.
-5. Fill in all the required form fields. Baker will need a reference to the _Product ID_, which will be something similar to `com.example.Baker.subscriptions.3months`.
+1. From the iTunes Connect page for your application, select _Manage In App Purchases_.
+2. Click the _Create New_ button.
+3. Select _Auto-Renewable Subscriptions_.
+4. Fill in all the required form fields. For each subscription you create, take a note of the _Product ID_ (which will be similar to `com.example.Baker.subscriptions.3months`): you will need to add them all to the `AUTO_RENEWABLE_SUBSCRIPTION_PRODUCT_IDS` constant in `Constants.h`.
 
 
 ### CREATE A SHELF.JSON FILE
