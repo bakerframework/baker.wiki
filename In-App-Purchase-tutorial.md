@@ -98,6 +98,6 @@ As described in the page, your server has to provide the endpoints for `PURCHASE
 
 ### TEST AND PUBLISH
 
-1. Test your publication, subscriptions and downloads
-2. If you have problems check the [Problems and Debugging](Problems-and-Debugging) page.
+1. Test your publication, subscriptions and downloads. To test purchases in the sandbox environment you will need to create an iTunes Connect test user. See the Apple documentation on [Testing a Store](http://developer.apple.com/library/mac/#documentation/NetworkingInternet/Conceptual/StoreKitGuide/DevelopingwithStoreKit/DevelopingwithStoreKit.html).
+2. If you have problems check the [[Problems and Debugging]] page or the [[[In App Purchase FAQ]].
 3. When you're ready, submit to the App Store.
