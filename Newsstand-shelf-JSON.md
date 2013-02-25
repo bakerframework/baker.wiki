@@ -13,7 +13,8 @@ To point Baker to the JSON file, set the `NEWSSTAND_MANIFEST_URL` constant in `C
     "info": "The original masterpiece by Sir A. Conan Doyle",
     "date": "1887-10-10 10:10:10",
     "cover": "http://bakerframework.com/newsstand-books/a-study-in-scarlet.png",
-    "url": "http://bakerframework.com/newsstand-books/a-study-in-scarlet.hpub"
+    "url": "http://bakerframework.com/newsstand-books/a-study-in-scarlet.hpub",
+    "product_id": "com.example.Baker.issues.january2013"
   },
   {
     "name": "a-study-in-green",
@@ -44,5 +45,7 @@ For best results on iPad, the cover size should be 270x360px.
 The URL pointing to the HPub file containing the issue. Baker will retrieve the issue from this URL every time a user decides to download it.
  * **info** ( _string_ , optional):  
 A short text that will be displayed below the title, in the shelf. It may be used to provide a summary of the content of an issue.
+ * **product_id** ( _string_, optional):  
+The product ID for a paid-for issue (from iTunes Connect).
 
 Note that, when Newsstand is enabled, Baker will not display any of the bundled books. In fact, you can delete the `books` folder from the Xcode project entirely.
