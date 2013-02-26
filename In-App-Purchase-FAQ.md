@@ -22,7 +22,7 @@ Check the log for `Invalid product identifier` errors and see the relevant FAQ f
 
 ## No issue is unlocked after buying a subscription
 
-The logic deciding which issues to unlock is up to an external server. Baker will push purchase receipt to `PURCHASE_CONFIRMATION_URL` and it will expect to find a list of unlocked issues at `PURCHASES_URL`.
+The logic deciding which issues to unlock is up to an external server. Baker will push purchase receipts to `PURCHASE_CONFIRMATION_URL` and it will expect to find a list of unlocked issues at `PURCHASES_URL`.
 
 Make sure the two constants are set and that your server conforms to the [[Baker server API]].
 
