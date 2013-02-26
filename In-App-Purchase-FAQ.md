@@ -25,3 +25,11 @@ Check the log for `Invalid product identifier` errors and see the relevant FAQ f
 The logic deciding which issues to unlock is up to an external server. Baker will push purchase receipt to `PURCHASE_CONFIRMATION_URL` and it will expect to find a list of unlocked issues at `PURCHASES_URL`.
 
 Make sure the two constants are set and that your server conforms to the [[Baker server API]].
+
+## I'm getting an "Impossible to connect to iTunes Store" error
+
+This could be due to a lot of different reasons, such as:
+
+* The Bundle ID for your app is not configured correctly. Double check with the value in iTunes Connect.
+* You are already logged in with a real user. Sign out from your Apple ID and sign in with a test user.
+* The error is telling the truth: the device cannot connect to the Store. Check your connection and make sure the Store sandbox is not temporarily unavailable
