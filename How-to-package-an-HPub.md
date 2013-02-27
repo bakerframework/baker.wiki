@@ -38,7 +38,7 @@ Archive:  a-study-in-scarlet.hpub
      1081  12-10-12 22:08   book.json
  ...
 ```
-If you see a list of files, everything is ok. If you see a single folder, you need to regenerate the zip file and to make sure you're not compressing the parent folder.
+If you see a list of files, everything is ok. If you see that all files are inside the same folder, you need to regenerate the zip file and to make sure you're not compressing the parent folder.
 
 Note that, if you try to unpack the file with tools such as the Mac OS X Archive Utility, a parent folder will always be created for you, whether it was originally in the hpub or not. This means you can't trust these tools to tell you whether your hpub is correct or not.
 
