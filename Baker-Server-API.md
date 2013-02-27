@@ -1,7 +1,3 @@
-NOTE: This page is a **work in progress** and it may not be up-to-date with the code currently on `master`.
-
-***
-
 Certain features will only be available when supporting Baker with an external server. You will need a server to:
 * Host the shelf JSON file
 * Support auto-renewable subscriptions
