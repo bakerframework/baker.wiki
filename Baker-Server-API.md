@@ -41,8 +41,8 @@ GET <NEWSSTAND_MANIFEST_URL>
 
 **Request parameters**
 
-* `app_id` (required)
-* `user_id` (required)
+* `app_id`
+* `user_id`
 
 **Response body example**
 
@@ -67,10 +67,10 @@ POST <PURCHASE_CONFIRMATION_URL>
 
 **Request parameters**
 
-* `app_id` (required)
-* `user_id` (required)
-* `receipt_data` (required): the App Store receipt, encoded in base64
-* `type` (required): the purchase type, either `issue`, `free-subscription` or `auto-renewable-subscription`
+* `app_id`
+* `user_id`
+* `receipt_data`: the App Store receipt, encoded in base64
+* `type`: the purchase type, either `issue`, `free-subscription` or `auto-renewable-subscription`
 
 **Response body example**
 
@@ -92,8 +92,8 @@ GET <PURCHASES_URL>
 
 **Request parameters**
 
-* `app_id` (required)
-* `user_id` (required)
+* `app_id`
+* `user_id`
 
 **Response body example**
 
