@@ -3,6 +3,8 @@ Certain features will only be available when supporting Baker with an external s
 * Support auto-renewable subscriptions
 * Track In-App Purchases
 
+While the shelf JSON can be a static file that you periodically update by hand, to support subscriptions and track purchases your server will need to implement some more logic.
+
 Note that you will need to implement the server-side code yourself (or find an existing solution).
 This page lists the API calls that Baker will use to push and pull information from your server. This means that the server will have to *offer* the API, while Baker will *use* it.
 
