@@ -13,6 +13,9 @@ Here's a step-by-step guide that might help you.
 7. If it's a problem with the HTML, test if it works on Mobile Safari first.
 8. Delete the app from the simulator/device and re-run.
 
+&nbsp;
+
+&nbsp;
 
 ### No luck... what should I do then?
 
@@ -28,4 +31,3 @@ If everything fails, then the best idea is to report a bug or ask the community 
 Please allow a few days to reply. While we are fast - sometimes lightning fast - that's not always the case.
 
 *Remember that if it's a problem on Apple's side (Xcode, iTunes Connect, etc) we can't help and we will ask you to use [Stack Overflow](http://stackoverflow.com/questions/tagged/ios) or [Apple's Developer Forums](http://devforums.apple.com/).*
-
