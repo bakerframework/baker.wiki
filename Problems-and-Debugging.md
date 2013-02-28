@@ -16,10 +16,15 @@ Here's a step-by-step guide that might help you.
 
 ### No luck... what should I do then?
 
-If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please try to be as detailed as possible, including at least:
+If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please write in the issue:
 
-1. The Baker version you're using.
-2. Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
-3. Try to explain if it's a problem with Baker or with the page HTML.
-4. **Include the full debug log** (Xcode -> Debug panel, copy and paste).
-5. Allow a few days to reply. While we are fast - sometimes lightning fast - that's not always the case.
+1. The *Baker version* you're using.
+2. Detail all the *steps required* for us to reproduce the problem reliably. Be as detailed as possible.
+3. **Include the full debug log** (Xcode -> Debug panel, copy and paste).
+4. If relevant to the issue, *add screenshots*.
+4. Try to explain if it's a problem with Baker or with the page HTML.
+
+Please allow a few days to reply. While we are fast - sometimes lightning fast - that's not always the case.
+
+*Remember that if it's a problem on Apple's side (Xcode, iTunes Connect, etc) we can't help and we will ask you to use [Stack Overflow](http://stackoverflow.com/questions/tagged/ios) or [Apple's Developer Forums](http://devforums.apple.com/).*
+
