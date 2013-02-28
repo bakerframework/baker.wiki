@@ -21,5 +21,5 @@ If everything fails, then the best idea is to report a bug or ask the community 
 1. The Baker version you're using.
 2. Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
 3. Try to explain if it's a problem with Baker or with the page HTML.
-4. Include the full debug log (Xcode -> Debug panel, copy and paste).
+4. **Include the full debug log** (Xcode -> Debug panel, copy and paste).
 5. Allow a few days to reply. While we are fast - sometimes lightning fast - that's not always the case.
