@@ -28,10 +28,10 @@ How to setup a magazine with Baker 4.0
 
 Documentation on Baker 3.2
 --------------------------
+These pages refer to an older version of the framework, but are in part still relevant.
 
 * [[Getting started with Baker Framework 3.2|http://bakerframework.com/tutorials/30/basic]]
 * [[FAQ]]
-* [[Newsstand support (iOS5)|3.2 Newsstand support]]
 * [[How to manage links and URLs|Managing links and URLs]]
 
 &nbsp;
@@ -70,6 +70,7 @@ More How Tos
 - [[Add a new localization]]
 - [[Newsstand vs Bundled publications support in Baker 4.0]]
 - [[Known glitches and solutions]]
+- [[3.2 Newsstand support]]
 
 Extras
 ------
