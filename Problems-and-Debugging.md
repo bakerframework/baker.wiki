@@ -19,7 +19,7 @@ Here's a step-by-step guide that might help you.
 If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please write in the issue:
 
 1. **Version** — The Baker version you're using.
-2. **Steps** Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
+2. **Steps** — Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
 3. **Log** — Include the full debug log (Xcode -> Debug panel, copy and paste).
 4. **Screenshots** — If relevant to the issue, add screenshots.
 5. Try to explain if it's a problem with Baker or with the page HTML.
