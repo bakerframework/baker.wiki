@@ -56,9 +56,7 @@ To add a Baker specific parameter to your `book.json` file you can either write 
 
 `"-baker-rendering": "three-cards",`
 
-Note that all lines except the last one should have a comma at the end.
-
-That's it. 
+That's it. Note that all lines except the last one should have a comma at the end.
 
 ### The `book.json` documentation says the URL parameter is required. What does it do? Do I need to get rid of the Baker URL that's there?
 Yes. The URL parameter identifies your book uniquely. It can also provide a path to your website for someone to download the book if you want it to. So you need to replace the one in the example with your own. It must be unique. 
