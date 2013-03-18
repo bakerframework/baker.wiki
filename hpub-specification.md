@@ -100,7 +100,7 @@ Required parameters:
 * **author** (_string|array_): Author of the publication. Use an array when more than one author is required, in the defined order.
  * If _array_, each item should be a _string_ containing the name of the author.
 * **url** (_string_): Unique identifier of the publication, using the [book:// protocol](https://github.com/Simbul/baker/wiki/Book-protocol).
-* **content** (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
+* **contents** (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
  * If file _hash_, it _must_ have at least the "url" item, pointing to the file.
 
 Optional parameters:
