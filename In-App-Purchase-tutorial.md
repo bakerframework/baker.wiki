@@ -1,6 +1,6 @@
 Using Baker is simple and even if there are some technicalities involved, it's doable with just basic technical knowledge.
 
-This tutorial assumes that you choose the Newsstand publication support in Baker and you want to **sell issues** and provide **auto-renewable subscriptions**.
+This tutorial assumes that you choose the **Newsstand** publication support in Baker and you want to **sell issues** and provide **auto-renewable subscriptions**.
 
 If your app only provides free issues, see [[4.0 tutorial for Newsstand]].
 
