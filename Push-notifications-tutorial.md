@@ -28,5 +28,11 @@ Baker applications also support the background download of a specific issue on t
 This will cause a refresh of the shelf and the background download of the issue named "a-study-in-scarlet"
 
 There are two things to remember while working with push notification in Baker (or in any other application), which are already pointed out in the links posted above, but deserve a direct remind here:
-* **You can start only one background download every 24 hours**; to override this limit you can insert the following line in the AppDelegate, right at the start of the _- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions_ method: `[[NSUserDefaults standardUserDefaults]setBool: YES forKey:@"NKDontThrottleNewsstandContentNotifications"];`.
+* **You can start only one background download every 24 hours**. However, you can override this limit while testing, by enabling `NKDontThrottleNewsstandContentNotifications` in `AppDelegate.m`, as in the following example:
+```objc
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+{
+  [[NSUserDefaults standardUserDefaults]setBool: YES forKey:@"NKDontThrottleNewsstandContentNotifications"];
+  ...
+```
 * While you can extend the support to the other types of notification and/or customize your notification payload with other custom properties, **you should keep the "aps" object reserved for Apple coded properties** and add custom properties outside it.
