@@ -32,7 +32,7 @@ There are two things to remember while working with push notification in Baker (
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    [[NSUserDefaults standardUserDefaults]setBool: YES forKey:@"NKDontThrottleNewsstandContentNotifications"];
+    [[NSUserDefaults standardUserDefaults] setBool:YES forKey:@"NKDontThrottleNewsstandContentNotifications"];
     ...
 ```
 * While you can extend the support to the other types of notification and/or customize your notification payload with other custom properties, **you should keep the "aps" object reserved for Apple coded properties** and add custom properties outside it.
