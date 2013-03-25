@@ -21,7 +21,7 @@ Baker applications also support the background download of a specific issue on t
 {
     "aps": {
         "content-available": 1
-    }
+    },
     "content-name": "a-study-in-scarlet"
 }
 ```
