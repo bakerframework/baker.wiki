@@ -19,7 +19,9 @@ What you get with Newsstand mode:
 * Your App is included in the special Newsstand folder
 * Your App's icon is automatically set to the cover of the most recently downloaded issue
 
-To setup Baker in Newsstand mode, follow the [[4.0 tutorial for Newsstand]]
+To setup Baker in Newsstand mode with **free** issues/subscriptions, follow the [[4.0 tutorial for Newsstand]].
+
+To setup Baker in Newsstand mode with **paid** issues/subscriptions, follow the [[In-App Purchase Tutorial]].
 
 # Mode 2: Standalone (without Newsstand)
 
