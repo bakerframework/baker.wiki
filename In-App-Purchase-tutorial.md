@@ -81,13 +81,15 @@ As described in the page, your server has to provide the endpoints for `PURCHASE
 1. Download and unzip the latest version from [the website](http://bakerframework.com/).
 2. Open `Baker.xcodeproj` in the latest version of Xcode.
 3. Change the Bundle ID in Baker to your own Bundle ID (which you can find on iTunes Connect).
+![Bundle ID Configuration](https://f.cloud.github.com/assets/147104/300432/0ac6cb60-9598-11e2-952e-9a6a25417d00.png)
 4. Replace the icon files (ios-icon-*.png, check the [Apple Guidelines](http://developer.apple.com/library/ios/#DOCUMENTATION/UserExperience/Conceptual/MobileHIG/IconsImages/IconsImages.html) for reference).
-5. Within Xcode, open the `Constants.h` file inside the `BakerShelf` folder.
-6. Set `NEWSSTAND_MANIFEST_URL` to to the endpoint that returns the **shelf JSON**.
-7. Set `PURCHASE_CONFIRMATION_URL` to the endpoint that accepts a **purchase confirmation**.
-8. Set `PURCHASES_URL` to the endpoint that returns **purchased issues and subscriptions**.
-9. Set `AUTO_RENEWABLE_SUBSCRIPTION_PRODUCT_IDS` to the iTunes Connect _Product ID_s of your subscriptions (e.g. `com.example.Baker.subscriptions.3months`).
-10. Note that you don't need to set `FREE_SUBSCRIPTION_PRODUCT_ID`, as you don't need a free subscription.
+5. Within Xcode, open the `Constants.h` file inside the `BakerShelf` folder, and:
+ 1. Set `NEWSSTAND_MANIFEST_URL` to to the endpoint that returns the **shelf JSON**.
+ 2. Set `PURCHASE_CONFIRMATION_URL` to the endpoint that accepts a **purchase confirmation**.
+ 3. Set `PURCHASES_URL` to the endpoint that returns **purchased issues and subscriptions**.
+ 4. Set `AUTO_RENEWABLE_SUBSCRIPTION_PRODUCT_IDS` to the iTunes Connect Product IDs of your subscriptions (e.g. `com.example.Baker.subscriptions.3months`).
+ 5. (optional) Set `POST_APNS_TOKEN_URL` to the URL that will receive the APNS device token for the user (necessary for Push Notifications).
+ 6. *Note that you don't need to set `FREE_SUBSCRIPTION_PRODUCT_ID`, as you don't need a free subscription when you have auto-renewable ones.*
 
 ### OPTIONAL CUSTOMIZATION
 
