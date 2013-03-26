@@ -17,7 +17,8 @@ When your publication is ready and tested in Mobile Safari, you have to wrap it 
 
 1. Create a folder (e.g. `a-study-in-scarlet`) and copy all your publication files into that. All the HTML files and book assets must be in the folder, no file outside the folder will be seen by Baker. Subdirectories are ok, as in any microsite.
 2. Create a file called `book.json`, with all the parameters required for Baker to display your book correctly. This file is known as a manifest and it must conform to the HPub standard. To know how to write a manifest and see some examples, [read here](hpub specification).
-3. (Optional) If you need a more advanced customization, there are also some extra parameters specific for Baker that you can find [here](Book.json Baker extension parameters).
+3. Validate the `book.json` file with [JSONLint](http://jsonlint.com/) to make sure it's correct.
+4. (Optional) If you need a more advanced customization, there are also some extra parameters specific for Baker that you can find [here](Book.json Baker extension parameters).
 
 After these simple steps are completed, your publication folder will contain an upacked HPub. Now there are two alternatives, depending on the kind of app you are building.
 See [[Newsstand vs Standalone publications in Baker 4.0]] if you're not sure which one applies to you.
