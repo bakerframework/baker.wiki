@@ -13,6 +13,18 @@ You might try, but it's there for a very specific reason: the delay we have ther
 A few developers are trying to port Baker to Android, but we still have not managed to test it. The most promising port is currently the [friar](https://github.com/hanchang/friar) project.
 A [BakerAndroid](https://github.com/mbharadwaj/BakerAndroid) project also exists, but it looks like it was abandoned.
 
+### A grayish overlay appears when I scroll the page
+
+Try adding an explicit CSS color rule for the body element, like this:
+
+```css
+body {
+  background: white;
+}
+```
+
+See [issue #651](https://github.com/Simbul/baker/issues/651) for more context.
+
 ## In-App Purchase questions
 
 ### I'm getting an `Invalid product identifier` error
