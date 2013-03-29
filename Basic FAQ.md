@@ -1,5 +1,7 @@
 # Basic FAQ
 
+This is a list of basic Frequently Asked Questions for Baker. If you cannot find your question, try with the [[Advanced FAQ]].
+
 ### How do I get started?
 Download the Baker E-Book Framework from [http://bakerframework.com/](http://bakerframework.com/).
 
