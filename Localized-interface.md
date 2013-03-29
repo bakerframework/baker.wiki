@@ -1,3 +1,7 @@
+The user interface for apps generated with Baker Framework supports multiple languages in addition to the default (english).
+
+# Adding a localization
+
 You can add a new localization to Baker in a few simple steps without any programming knowledge.
 
 1. In Xcode, select your project and click the plus (+) button under Localizations.
