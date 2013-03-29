@@ -5,7 +5,7 @@ To this day, ebooks have been limited by an old standard created in the pre-Kind
 Baker is the first stepping stone to show that we could already be using the powerful HTML5 language
 to create books with real typography, real layouts and high-quality design.
 
-&nbsp; 
+&nbsp;
 
 How to setup a magazine with Baker 4.0
 --------------------------------------
@@ -59,7 +59,7 @@ Baker Framework
 More How Tos
 ------------
 
-- [Baker Walkthrough/FAQ for Newbies](https://github.com/Simbul/baker/wiki/Baker-Walkthrough-FAQ-for-Newbies)
+- [[Basic FAQ]]
 - [[Proper cleanup]] to remove cached images and old data.
 - [[Use Baker JavaScript Events]], to know when the page is visible
 - [[Publish on iPad and iPhone]]
