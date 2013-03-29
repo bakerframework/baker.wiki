@@ -31,7 +31,6 @@ Documentation on Baker 3.2
 These pages refer to an older version of the framework, but are in part still relevant.
 
 * [[Getting started with Baker Framework 3.2|http://bakerframework.com/tutorials/30/basic]]
-* [[FAQ]]
 * [[How to manage links and URLs|Managing links and URLs]]
 
 &nbsp;
@@ -60,15 +59,14 @@ More How Tos
 ------------
 
 - [[Basic FAQ]]
+- [[Advanced FAQ]]
 - [[Proper cleanup]] to remove cached images and old data.
 - [[Use Baker JavaScript Events]], to know when the page is visible
 - [[Publish on iPad and iPhone]]
 - [[Take pages screenshots for a Baker book]]
 - [[Deployment with Testflight]]
-- [[App Store Deployment]]
 - [[Adding an Index Bar to your publication]]
-- [[Add a new localization]]
-- [[Newsstand vs Bundled publications support in Baker 4.0]]
+- [[Localized interface]]
 - [[Known glitches and solutions]]
 - [[3.2 Newsstand support]]
 
