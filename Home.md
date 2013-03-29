@@ -67,7 +67,6 @@ More How Tos
 - [[Deployment with Testflight]]
 - [[Adding an Index Bar to your publication]]
 - [[Localized interface]]
-- [[Known glitches and solutions]]
 - [[3.2 Newsstand support]]
 
 Extras
