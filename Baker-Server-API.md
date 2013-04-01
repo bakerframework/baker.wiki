@@ -150,3 +150,15 @@ would result in a call to a URL similar to
 http://example.com/com.example.Baker/0ADC7F77-3B9F-49A4-8D9E-6300CC7EE51A/purchases
                    \___ :app_id ___/ \____________ :user_id ____________/
 ```
+
+Note that, when either `app_id` or `user_id` are not part of the URL, they will still be passed in as parameters to the call (in the query string for a `GET` call and in the body for a `POST` call).
+
+## RESTful API example
+
+This is an example of how a RESTful API might look like:
+```objc
+#define NEWSSTAND_MANIFEST_URL @"http://example.com/:app_id/issues"
+#define PURCHASE_CONFIRMATION_URL @"http://example.com/:app_id/:user_id/confirm_purchase"
+#define PURCHASES_URL @"http://example.com/:app_id/:user_id/purchases"
+#define POST_APNS_TOKEN_URL @"http://example.com/:app_id/:user_id/apns_token"
+```
