@@ -136,7 +136,7 @@ This call does not require any response.
 
 # Advanced usage
 
-Baker supports placeholders in the URL constants, in an effort to conform to a more REST-like API.
+Baker supports placeholders in the URL constants, to allow for a more [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer#RESTful_web_APIs) API.
 Note that this section is totally optional and it won't add any functionality to the API.
 
 The supported placeholders are `:app_id` and `:user_id`. When Baker calls an API endpoint, the placeholders will automatically be replaced with the relevant values.
