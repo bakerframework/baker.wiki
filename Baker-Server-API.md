@@ -157,8 +157,8 @@ Note that, when either `app_id` or `user_id` are not part of the URL, they will 
 
 This is an example of how a RESTful API might look like:
 ```objc
-#define NEWSSTAND_MANIFEST_URL @"http://example.com/:app_id/issues"
+#define NEWSSTAND_MANIFEST_URL    @"http://example.com/:app_id/issues"
 #define PURCHASE_CONFIRMATION_URL @"http://example.com/:app_id/:user_id/confirm_purchase"
-#define PURCHASES_URL @"http://example.com/:app_id/:user_id/purchases"
-#define POST_APNS_TOKEN_URL @"http://example.com/:app_id/:user_id/apns_token"
+#define PURCHASES_URL             @"http://example.com/:app_id/:user_id/purchases"
+#define POST_APNS_TOKEN_URL       @"http://example.com/:app_id/:user_id/apns_token"
 ```
