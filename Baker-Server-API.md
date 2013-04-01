@@ -133,3 +133,20 @@ POST <POST_APNS_TOKEN_URL>
 **Response body example**
 
 This call does not require any response.
+
+# Advanced usage
+
+Baker supports placeholders in the URL constants, in an effort to conform to a more REST-like API.
+Note that this section is totally optional and it won't add any functionality to the API.
+
+The supported placeholders are `:app_id` and `:user_id`. When Baker calls an API endpoint, the placeholders will automatically be replaced with the relevant values.
+
+For example, the following `PURCHASES_URL` definition
+```objc
+#define PURCHASES_URL @"http://example.com/:app_id/:user_id/purchases"
+```
+would result in a call to a URL similar to
+```text
+http://example.com/com.example.Baker/0ADC7F77-3B9F-49A4-8D9E-6300CC7EE51A/purchases
+                   \___ :app_id ___/ \____________ :user_id ____________/
+```
