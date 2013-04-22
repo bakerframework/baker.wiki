@@ -1,4 +1,4 @@
-_NOTE: Baker 4.0 does not support the book protocol for downloads. Use version 3.2.x instead._
+_NOTE: Baker 4.1 support only a subset of the book protocol features (see below), while Baker 4.0 does not support the book protocol. If you want to take advantege of the full book protocol use version 3.2.x instead._
 
 —
 
@@ -26,7 +26,7 @@ Notes:
 
 ## Usage in Baker
 
-Baker understands `book://` links inside books. When the user clicks on such a link, Baker will automatically **download and open** the book the link points to, replacing the current book with it.
+Baker understands `book://` links inside books. When the user clicks on such a link Baker will automatically **download and open** the book the link points to, replacing the current book with it.
 
 Baker supports a special URL: when clicked, a link pointing to `book://local` will go back from a downloaded book to the default book originally contained in the published Baker app.
 
@@ -35,3 +35,11 @@ This will allow:
 1. Manual updates of the current book.
 2. The creation of a lightweight version or some kind of "bookshelf" to download books: the default book in the app will just be a collection of `book://` links, allowing the users to download the book they want (using `book://local` to go back to the "bookshelf" and download another one).
 3. The creation of chains of books, of downloadable references and so on.
+
+From version **4.1** `book://` links are associated to the books shelf. When the user clicks on such a link Baker will automatically **bring the user back to the shelf**, then ...
+
+* if the book is **available for download the download will start**
+* if the book is **already downloaded it will be opened**
+
+`book://local` link is not supported anymore, the user can click on the back button in the navigation bar to return to the shelf.
+Deeper support for the book protocol (address a single page and a specific anchor) are unavailable.
