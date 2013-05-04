@@ -1,6 +1,6 @@
 Using Baker is simple and even if there are some technicalities involved, it's doable with just basic technical knowledge.
 
-This tutorial assumes that you choose the Newsstand publication support in Baker. If you're not sure, read [here](https://github.com/Simbul/baker/wiki/Newsstand-vs-Standalone-publications-in-Baker-4.0).
+This tutorial assumes that you choose the Newsstand publication support in Baker for free issues only. For paid issues, read [[here|Tutorial for Newsstand with In-App Purchase]]. If you're not sure, read [here](https://github.com/Simbul/baker/wiki/Newsstand-vs-Standalone-publications-in-Baker-4.0).
 
 
 ***
