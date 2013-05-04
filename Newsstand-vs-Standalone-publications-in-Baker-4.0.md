@@ -19,9 +19,9 @@ What you get with Newsstand mode:
 * Your App is included in the special Newsstand folder
 * Your App's icon is automatically set to the cover of the most recently downloaded issue
 
-To setup Baker in Newsstand mode with **free** issues/subscriptions, follow the [[4.0 tutorial for Newsstand]].
+To setup Baker in Newsstand mode with **free** issues/subscriptions, follow the [[Tutorial for Newsstand with Free issues]].
 
-To setup Baker in Newsstand mode with **paid** issues/subscriptions, follow the [[In-App Purchase Tutorial]].
+To setup Baker in Newsstand mode with **paid** issues/subscriptions, follow the [[Tutorial for Newsstand with In App Purchase]].
 
 # Mode 2: Standalone (without Newsstand)
 
@@ -32,5 +32,6 @@ What you get with Standalone mode:
 * You don't need a server to host your publications (your App will be self-contained)
 * You don't have to periodically publish new issues (as required by Newsstand)
 * You don't have to configure Newsstand in iTunes Connect
+* You have just one magazine or book to be releases (even paid for)
 
-To setup Baker in Standalone mode, follow the [[4.0 tutorial for Standalone]]
+To setup Baker in Standalone mode, follow the [[Tutorial for Standalone App]]
