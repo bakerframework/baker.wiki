@@ -12,7 +12,7 @@ How to setup a magazine with Baker 4.1
 
 1. Decide whether you need [[a Newsstand or a Standalone App|Newsstand-vs-Standalone-publications-in-Baker-4.0]]
 2. Setup your publication
-   * ...within **Newsstand** with **Free issues** only, [[read here|Tutorial for Newsstand with Free issues]] _(supports remote downloads, doesn't require a server)_.
+   * ...within **Newsstand** with **Free issues** only, [[read here|Tutorial for Newsstand with Free issues]] _(supports remote downloads, does not require a server)_.
    * ...within **Newsstand** with **In-App Purchases**, [[read here|Tutorial for Newsstand with In App Purchase]] _(you can buy issues and subscriptions, does require a server)_
    * ...as a **Standalone** app, [[read here|Tutorial for Standalone App]] _(as a standard application, non-Newsstand)_.
 3. If you have problems, see [[Problems and Debugging]].
