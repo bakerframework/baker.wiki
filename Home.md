@@ -22,6 +22,7 @@ How to setup a magazine with Baker 4.1
 
 * [[How to package an HPub]]
 * [[Newsstand shelf JSON]]
+* [[Baker Server API]]
 * [[Subscription pingback]]
 * [[Push notifications tutorial]]
 * [[Issue cover displayed in Newsstand]]
