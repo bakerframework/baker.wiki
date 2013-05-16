@@ -17,7 +17,7 @@ REQUIREMENTS
 ### CREATE YOUR PUBLICATIONS
 
 1. **Create** your issues using the [HPub tutorial](How to package an HPub).
-2. **Zip** the publication and rename from _zip_ to [Hpubs](hpub specification) 
+2. **Zip** the publication and rename from _zip_ to [Hpub](hpub specification) 
    * remember to select all the files and zip them, do not zip the folder
    * the file extension must be `filename.hpub`, not `filename.zip.hpub` or `filename.hpub.zip`
 3. **Upload** the each Hpub to your web server (just the Hpub). Test and make sure that you can download them from a browser. (e.g. `http://example.com/publication/issue1.hpub`).
