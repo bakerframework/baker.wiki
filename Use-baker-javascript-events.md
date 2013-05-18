@@ -16,3 +16,15 @@ Window Blur: the page is not visible anymore
 The `blur` event is fired when the page goes off-screen and is not visible anymore. It's useful to disable animations, sounds and videos that might be playing in the background at the right moment.
 
     window.addEventListener("blur", function() { ... }, true);
+
+URL not handled: an external app for the URL could not be found
+---------------------------------------------------------------
+
+It's possible to send messages to other installed iOS applications by crafting a special URL. For example, clicking the following link will open the Twitter app:
+```html
+<a href="twitter://post?message=hello%20world">Share On Twitter</a>
+```
+
+The `urlnothandled` event is fired when such a link is clicked and the corresponding app is not installed on the device. The event has a `url` parameter.
+
+    window.addEventListener("urlnothandled", function(event) { alert(event.url) });
