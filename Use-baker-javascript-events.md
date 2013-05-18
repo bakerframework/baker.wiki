@@ -7,7 +7,9 @@ Window Focus: the page is now visible
 
 The `focus` event is fired when the page gets visualized on the screen. It's useful to trigger animations and event exactly when the user starts looking at the page.
 
-    window.addEventListener("focus", function() { ... }, true);
+```js
+window.addEventListener("focus", function() { ... }, true);
+```
 
 
 Window Blur: the page is not visible anymore
@@ -15,7 +17,9 @@ Window Blur: the page is not visible anymore
 
 The `blur` event is fired when the page goes off-screen and is not visible anymore. It's useful to disable animations, sounds and videos that might be playing in the background at the right moment.
 
-    window.addEventListener("blur", function() { ... }, true);
+```js
+window.addEventListener("blur", function() { ... }, true);
+```
 
 URL not handled: an external app for the URL could not be found
 ---------------------------------------------------------------
@@ -27,4 +31,6 @@ It's possible to send messages to other installed iOS applications by crafting a
 
 The `urlnothandled` event is fired when such a link is clicked and the corresponding app is not installed on the device. The event has a `url` parameter.
 
-    window.addEventListener("urlnothandled", function(event) { alert(event.url) });
+```js
+window.addEventListener("urlnothandled", function(event) { alert(event.url) });
+```
