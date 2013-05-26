@@ -25,6 +25,12 @@ body {
 
 See [issue #651](https://github.com/Simbul/baker/issues/651) for more context.
 
+### The download progress bar in the shelf never moves
+
+Baker needs your server to return how big the file is in order to draw the progress bar (otherwise there's no way of knowing how close to completion the download is).
+Make sure your server is returning a correct `Content-Length` header for the download endpoint (e.g. the URL of your HPUB file).
+
+
 ## In-App Purchase questions
 
 ### I'm getting an `Invalid product identifier` error
