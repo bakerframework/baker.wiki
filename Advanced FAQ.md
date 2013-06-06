@@ -66,3 +66,7 @@ This could be due to a lot of different reasons, such as:
 * The Bundle ID for your app is not configured correctly. Double check with the value in iTunes Connect.
 * You are already logged in with a real user. Sign out from your Apple ID and sign in with a test user.
 * The error is telling the truth: the device cannot connect to the Store. Check your connection and make sure the Store sandbox is not temporarily unavailable
+
+### "Missing Push Notification Entitlement" on submission to iTunes Connect
+
+You may get this alert when uploading your magazine to iTunes Connect. According to other app creators, this is not an issue: if you are not using push notifications, the app will be approved all the same. See issue [879](https://github.com/Simbul/baker/issues/879).
