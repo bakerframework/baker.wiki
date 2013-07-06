@@ -27,12 +27,13 @@ We want a digital publishing format that:
 The file book.json _must_ be a properly formatted [JSON](http://www.json.org/) file.
 
 An example of the minimal form:
-```
+
+```json
 {
   "title": "The Study in Scarlet",
   "author": "Arthur Conan Doyle",
   "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
-  
+
   "contents": [
     "Article-Lorem.html",
     "Article-Ipsum.html",
@@ -44,7 +45,8 @@ An example of the minimal form:
 ```
 
 An example of the full form:
-```
+
+```json
 {
   "hpub": 1,
   "title": "The Study in Scarlet",
@@ -54,10 +56,10 @@ An example of the full form:
   "date": "2011-08-23",
   "url": "book://bakerframework.com/books/arthurconandoyle-thestudyinscarlet",
   "cover": "assets/study-in-scarlet.png",
-  
+
   "orientation": "both",
   "zoomable": false,
-  
+
   "-baker-background": "#000000",
   "-baker-vertical-bounce": true,
   "-baker-index-bounce": true,
@@ -65,7 +67,7 @@ An example of the full form:
   "-baker-media-autoplay": true,
 
   "-treesaver-loopArticles": "true",
-  
+
   "contents": [
     "Book Cover.html",
     "Book Index.html",
@@ -96,23 +98,23 @@ An example of the full form:
 Required parameters:
 
 
-* **title** (_string_): Title of the publication
-* **author** (_string|array_): Author of the publication. Use an array when more than one author is required, in the defined order.
+* **title** ( _string_ ): Title of the publication
+* **author** ( _string|array_ ): Author of the publication. Use an array when more than one author is required, in the defined order.
  * If _array_, each item should be a _string_ containing the name of the author.
-* **url** (_string_): Unique identifier of the publication, using the [book:// protocol](https://github.com/Simbul/baker/wiki/Book-protocol).
-* **contents** (_array_): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
+* **url** ( _string_ ): Unique identifier of the publication, using the [book:// protocol](https://github.com/Simbul/baker/wiki/Book-protocol).
+* **contents** ( _array_ ): List of all the pages contained in the publication, in the correct visualization order. Each item should be either a _string_ containing the filename or a file _hash_.
  * If file _hash_, it _must_ have at least the "url" item, pointing to the file.
 
 Optional parameters:
 
-* **hpub** (_number_, default: 1): Version of the HPub specification.
-* **creator** (_string|array_): Creator of the publication. Person that edited and prepared the digital publication itself.
+* **hpub** ( _number_, default: `1` ): Version of the HPub specification.
+* **creator** ( _string|array_ ): Creator of the publication. Person that edited and prepared the digital publication itself.
  * If _array_, each item should be a _string_ containing the name of the author.
-* **publisher** (_string_): Publisher entity.
-* **date** (_string_): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be "yyyy-mm-dd" (year, month, day: i.e. "2011-10-03").
-* **orientation** (_string_, default: `both`): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _"both"_, _"portrait"_, _"landscape"_, all lowercase.
-* **zoomable** (_bool_, default: false): Since ebooks can be read on touch devices supporting pinch to zoom, the author might choose to allow zoom of the page, instead of using a specific JavaScript solution.
-* **cover** (_string_): relative path to the location of the PNG file.
+* **publisher** ( _string_ ): Publisher entity.
+* **date** ( _string_ ): Release date of the current publications. This _should_ be updated when the content of the publication gets updated. The format must be "yyyy-mm-dd" (year, month, day: i.e. "2011-10-03").
+* **orientation** ( _string_, default: `both` ): Since ebooks can be read on devices supporting different orientations, the publication orientation can be defined. Possible options are _"both"_, _"portrait"_, _"landscape"_, all lowercase.
+* **zoomable** ( _bool_, default: `false` ): Since ebooks can be read on touch devices supporting pinch to zoom, the author might choose to allow zoom of the page, instead of using a specific JavaScript solution.
+* **cover** ( _string_ ): relative path to the location of the PNG file.
 
 Extensions:
 
