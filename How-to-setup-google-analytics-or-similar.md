@@ -60,7 +60,22 @@ For example, using Google Analytics it could be something like:
     }
 ```
 
+Using Countly can be something like:
+```
+NSDictionary * dict = [NSDictionary dictionaryWithObjectsAndKeys: @"More data", @"Baker", nil];
 
+if ([[notification name] isEqualToString:@"BakerApplicationStart"]) {
+        [[Countly sharedInstance] recordEvent:@"Baker App Open" segmentation:dict count:1];
+    } else if ([[notification name] isEqualToString:@"BakerIssueDownload"]) {
+        [[Countly sharedInstance] recordEvent:@"Baker Issue Download" segmentation:dict count:1];
+    } else if ([[notification name] isEqualToString:@"BakerIssueOpen"]) {
+        [[Countly sharedInstance] recordEvent:@"Baker Issue Open" segmentation:dict count:1];
+    } else if ([[notification name] isEqualToString:@"BakerIssueBuy"]) {
+        [[Countly sharedInstance] recordEvent:@"Baker Issue Buy" segmentation:dict count:1];
+    } else if (...) {
+        // add more
+    }
+```
 
 
 
