@@ -16,6 +16,7 @@ Get the analytics library you want to use. A few options are:
 * [Countly](http://count.ly/) with the [iOS SDK](https://github.com/Countly/countly-sdk-ios)
 
 Add the library to your Baker Xcode project. In case of Google Analytics SDK 2.0 you must add:
+
 	* GAI.h
 	* GAITracker.h
 	* GAITrackedViewController.h
@@ -24,6 +25,7 @@ Add the library to your Baker Xcode project. In case of Google Analytics SDK 2.0
 	* libGoogleAnalytics.a
 
 Specifically, the Google Analytics SDK uses the CoreData and SystemConfiguration frameworks, so you will need to add the following to your application target's linked libraries (select the Target and add them under Summary):
+
 	* libGoogleAnalytics.a
 	* CoreData.framework
 	* SystemConfiguration.framework
