@@ -26,6 +26,7 @@ How to setup a magazine with Baker 4.1
 * [[Subscription pingback]]
 * [[Push notifications tutorial]]
 * [[Issue cover displayed in Newsstand]]
+* [[How to setup Google Analytics or similar]]
 
 &nbsp;
 
