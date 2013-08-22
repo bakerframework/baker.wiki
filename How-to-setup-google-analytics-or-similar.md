@@ -24,7 +24,7 @@ Add the library to your Baker Xcode project. In case of Google Analytics SDK 2.0
 	* GAITransactionItem.h
 	* libGoogleAnalytics.a
 
-Specifically, the Google Analytics SDK uses the CoreData and SystemConfiguration frameworks, so you will need to add the following to your application target's linked libraries (select the Target and add them under Summary):
+Please note that there's also a `libGoogleAnalytics_debug.a`, but it will not work (unless you know what you're doing). Specifically, the Google Analytics SDK uses the CoreData and SystemConfiguration frameworks, so you will need to add the following to your application target's linked libraries (select the Target and add them under Summary):
 
 	* libGoogleAnalytics.a
 	* CoreData.framework
