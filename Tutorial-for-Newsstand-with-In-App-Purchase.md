@@ -39,7 +39,7 @@ To sell an issue, you need to create a corresponding non-consumable product in [
 
 ### CREATE SUBSCRIPTIONS ON ITUNES CONNECT
 
-To meet the App Store requirements for a Newsstand app, you **must** provide a [subscription](http://developer.apple.com/library/mac/#documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/14_Newsstand/Newsstand.html). You can create one on [iTunes Connect](http://itunesconnect.apple.com), similarly to what you did for issues.
+To meet the App Store requirements for a Newsstand app, you **must** provide a [subscription](https://developer.apple.com/library/ios/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/14_Newsstand/Newsstand.html). You can create one on [iTunes Connect](http://itunesconnect.apple.com), similarly to what you did for issues.
 
 1. From the iTunes Connect page for your application, select _Manage In App Purchases_.
 2. Click the _Create New_ button.
@@ -82,7 +82,7 @@ As described in the page, your server has to provide the endpoints for `PURCHASE
 2. Open `Baker.xcodeproj` in the latest version of Xcode.
 3. Change the Bundle ID in Baker to your own Bundle ID (which you can find on iTunes Connect).
 ![Bundle ID Configuration](https://f.cloud.github.com/assets/147104/300432/0ac6cb60-9598-11e2-952e-9a6a25417d00.png)
-4. Replace the icon files (ios-icon-*.png, check the [Apple Guidelines](http://developer.apple.com/library/ios/#DOCUMENTATION/UserExperience/Conceptual/MobileHIG/IconsImages/IconsImages.html) for reference).
+4. Replace the icon files (ios-icon-*.png, check the [Apple Guidelines](https://developer.apple.com/library/ios/documentation/userexperience/conceptual/mobilehig/IconsImages/IconsImages.html) for reference).
 5. Within Xcode, open the `Constants.h` file inside the `BakerShelf` folder, and:
  1. Set `NEWSSTAND_MANIFEST_URL` to to the endpoint that returns the **shelf JSON**.
  2. Set `PURCHASE_CONFIRMATION_URL` to the endpoint that accepts a **purchase confirmation**.
@@ -101,6 +101,6 @@ As described in the page, your server has to provide the endpoints for `PURCHASE
 
 ### TEST AND PUBLISH
 
-1. Test your publication, subscriptions and downloads. To test purchases in the sandbox environment you will need to create an iTunes Connect test user. See the Apple documentation on [Testing a Store](http://developer.apple.com/library/mac/#documentation/NetworkingInternet/Conceptual/StoreKitGuide/DevelopingwithStoreKit/DevelopingwithStoreKit.html). Remember that, before testing, you will need to sign out from your real Apple ID.
+1. Test your publication, subscriptions and downloads. To test purchases in the sandbox environment you will need to create an iTunes Connect test user. See the Apple documentation on [Testing a Store](https://developer.apple.com/library/ios/documentation/NetworkingInternet/Conceptual/StoreKitGuide/DevelopingwithStoreKit/DevelopingwithStoreKit.html). Remember that, before testing, you will need to sign out from your real Apple ID.
 2. If you have problems check the [[Problems and Debugging]] page or the [[In App Purchase FAQ]].
 3. When you're ready, submit to the App Store.
