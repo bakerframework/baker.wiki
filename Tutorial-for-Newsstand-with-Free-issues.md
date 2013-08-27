@@ -47,7 +47,7 @@ Example `shelf.json` file with a single issue. Notice the path of the hpub and t
 
 ### CONFIGURE NEWSSTAND ON ITUNES CONNECT
 
-To meet the App Store requirements for a Newsstand app, you **must** provide a [free subscription](http://developer.apple.com/library/mac/#documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/14_Newsstand/Newsstand.html). You can create one on [iTunes Connect](http://itunesconnect.apple.com). Follow Apple instructions to do that, we can't unfortunately provide support for the Apple side of things.
+To meet the App Store requirements for a Newsstand app, you **must** provide a [free subscription](https://developer.apple.com/library/ios/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/14_Newsstand/Newsstand.html). You can create one on [iTunes Connect](http://itunesconnect.apple.com). Follow Apple instructions to do that, we can't unfortunately provide support for the Apple side of things.
 
 1. You need to have your application already created in iTunes Connect (don't worry, it's not submitting anything yet).
 2. From the iTunes Connect page for your application, select _Manage In App Purchases_.
@@ -60,7 +60,7 @@ To meet the App Store requirements for a Newsstand app, you **must** provide a [
 1. Download and unzip the latest version from [the website](http://bakerframework.com/).
 2. Open `Baker.xcodeproj` in the latest version of Xcode.
 3. Change the Bundle ID in Baker to your own Bundle ID (which you can find on iTunes Connect).
-4. Replace the icon files (ios-icon-*.png, check the [Apple Guidelines](http://developer.apple.com/library/ios/#DOCUMENTATION/UserExperience/Conceptual/MobileHIG/IconsImages/IconsImages.html) for reference).
+4. Replace the icon files (ios-icon-*.png, check the [Apple Guidelines](https://developer.apple.com/library/ios/documentation/userexperience/conceptual/mobilehig/IconsImages/IconsImages.html) for reference).
 5. Within Xcode, open file `Constants.h` inside the `BakerShelf` folder.
 6. Set `NEWSSTAND_MANIFEST_URL` to the full `shelf.json` URL (e.g. `http://example.com/baker/shelf.json`).
 7. Set `FREE_SUBSCRIPTION_PRODUCT_ID` to the iTunes Connect _Product ID_ of your free subscription (e.g. `com.example.Baker.subscriptions.free`).
