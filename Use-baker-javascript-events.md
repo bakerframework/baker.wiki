@@ -36,3 +36,16 @@ The `urlnothandled` event is fired when such a link is clicked and the correspon
 ```js
 window.addEventListener("urlnothandled", function(event) { alert(event.url) });
 ```
+
+Info box initialization with `user_id` and `app_id`
+---------------------------------------------------
+
+_Since Baker 4.2_
+
+Whenever the `info.html` page is loaded in the Info box, an `init` event is generated inside the page to pass in the current `user_id` and `app_id` (see [[Baker Server API]] for a description of the parameters).
+
+The following example listens to the even and creates an alert popup with the values of the parameters.
+
+```js
+window.addEventListener("init", function(event) { alert(event.user_id + " " + event.app_id) });
+```
