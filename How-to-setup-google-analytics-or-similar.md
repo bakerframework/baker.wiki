@@ -38,7 +38,7 @@ Please note that there's also a `libGoogleAnalytics_debug.a`, but it will not wo
 Open `BakerAnalyticsEvents.m` and:
 
 1. Import the library adding at the beginning of the file:
-  * `#import "GAI.h"` for Google Analytics
+  * `#import "GAI.h"` and `#import "GAIDictionaryBuilder.h"` for Google Analytics
   * `#import "Countly.h"` for Countly
 
 2. Add the tracking initialization inside the function `init` with **your tracking keys**, as provided by the service.
@@ -93,5 +93,4 @@ if ([[notification name] isEqualToString:@"BakerApplicationStart"]) {
         // add more
     }
 ```
-
 
