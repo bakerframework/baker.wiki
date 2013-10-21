@@ -18,7 +18,11 @@
    * Issue download failure scenarios
       * Disable the internet connection
       * Try downloading an issue
-      * Close the simulator
+      * On a clean build, Baker should notify of missing internet connection
+      * Restore the internet connection
+      * Try downloading an issue
+      * During the download disable the internet connection again
+      * Close Baker
       * Restore the internet connection
       * Reopen Baker in the simulator
       * The issue should resume downloading / have been downloaded already
