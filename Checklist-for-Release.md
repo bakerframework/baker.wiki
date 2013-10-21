@@ -4,7 +4,7 @@
 2. Verify "version" (should be empty) and "build" (should be the current version, e.g. `Baker-321`) in plist file (push if necessary)
 3. Test Standalone support
 4. Test Newsstand support
-5. Test on simulator (5.0, 6.0)
+5. Test on simulator (6.0, 7.0)
    * Change page by tap and swipe
    * Scroll and tap to scroll
    * Download a book
