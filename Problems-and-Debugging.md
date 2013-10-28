@@ -11,7 +11,8 @@ Here's a step-by-step guide that might help you.
 5. If it still doesn't work, try testing the `master` version from GitHub: while it's not considered stable, sometimes it will contain the bugfix you need.
 6. Validate all your JSON files with [JSONLint](http://jsonlint.com/). This includes your `book.json` files and your `shelf.json` if you're using Newsstand Mode.
 7. If it's a problem with the HTML, test if it works on Mobile Safari first.
-8. Delete the app from the simulator/device and re-run.
+8. If it's a problem with iTunes Purchases / Subscriptions, please be aware that from iOS7 you can just test it from the device. Doesn't work on the simulator.
+9. Delete the app from the simulator/device and re-run.
 
 &nbsp;
 
@@ -19,7 +20,7 @@ Here's a step-by-step guide that might help you.
 
 ### No luck... what should I do then?
 
-If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please write in the issue:
+If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please write back in the issue the following details:
 
 1. **Version** — The Baker version you're using.
 2. **Steps** — Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
@@ -30,4 +31,4 @@ If everything fails, then the best idea is to report a bug or ask the community 
 
 Please allow a few days to reply. While we are fast - sometimes lightning fast - that's not always the case.
 
-*Remember that if it's a problem on Apple's side (Xcode, iTunes Connect, etc) we can't help and we will ask you to use [Stack Overflow](http://stackoverflow.com/questions/tagged/ios) or [Apple's Developer Forums](http://devforums.apple.com/).*
+*Remember that if it's a problem on Apple's side (Xcode, iTunes Connect, Subscriptions, etc) we can't help and we will ask you to use [Stack Overflow](http://stackoverflow.com/questions/tagged/ios) or [Apple's Developer Forums](http://devforums.apple.com/).*
