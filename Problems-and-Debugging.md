@@ -20,7 +20,7 @@ Here's a step-by-step guide that might help you.
 
 ### No luck... what should I do then?
 
-If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please write back in the issue the following details:
+If everything fails, then the best idea is to report a bug or ask the community on the [Issues page](https://github.com/Simbul/baker/issues) above. When you do that, please **write back** in the issue the following details:
 
 1. **Version** — The Baker version you're using.
 2. **Steps** — Detail all the steps required for us to reproduce the problem reliably. Be as detailed as possible.
