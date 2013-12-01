@@ -11,7 +11,7 @@ REQUIREMENTS
 
 1. A Mac with Xcode
 2. An [Apple iOS Developer account](https://developer.apple.com/programs/ios/) (required to test Newsstand and publish to the store).
-3. A server (to store your issues)
+3. A server (to store your issues and handle In App Purchase validation and tracking)
 
 ***
 
@@ -73,7 +73,9 @@ Example `shelf.json` file with a single issue. Notice the path of the hpub and t
 ### CONFIGURE YOUR SUBSCRIPTION MANAGEMENT SERVER
 
 To use auto-renewable subscriptions, you need to implement a server following the [[Baker Server API]].
-As described in the page, your server has to provide the endpoints for `PURCHASE_CONFIRMATION_URL` and `PURCHASES_URL`.
+As described in the page, your server has to provide the endpoints for `PURCHASE_CONFIRMATION_URL` and `PURCHASES_URL`.  To learn more about the Baker Framework's Open Source server backend - Baker Cloud Console (CE) you can read more information on the Baker Framework website.  [Baker Cloud Console (CE)](http://bakerframework.com/bakercloudce)
+
+There are also other Third-Party Server options available.  You can read more about those [here](http://bakerframework.com/servers). 
 
 
 ### CONFIGURE BAKER WITH NEWSSTAND AND SUBSCRIPTIONS
