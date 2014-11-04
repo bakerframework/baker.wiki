@@ -1,3 +1,9 @@
+## Baker 4.3
+
+As of version 4.3, the Baker app is universal by default, support iPad and iPhone.
+
+## Introduction
+
 Baker allows you to publish on the iPad, but if you want to you might want to publish on the iPhone only, or both of them. Doing this is quite simple and requires only two steps.
 
 ## Switch the project to the mode you want
