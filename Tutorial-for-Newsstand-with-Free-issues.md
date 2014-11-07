@@ -61,14 +61,14 @@ To meet the App Store requirements for a Newsstand app, you **must** provide a [
 2. Open `Baker.xcodeproj` in the latest version of Xcode.
 3. Change the Bundle ID in Baker to your own Bundle ID (which you can find on iTunes Connect).
 4. Replace the icon files (ios-icon-*.png, check the [Apple Guidelines](https://developer.apple.com/library/ios/documentation/userexperience/conceptual/mobilehig/IconsImages/IconsImages.html) for reference).
-5. Within Xcode, open file `Constants.h` inside the `BakerShelf` folder.
-6. Set `NEWSSTAND_MANIFEST_URL` to the full `shelf.json` URL (e.g. `http://example.com/baker/shelf.json`).
-7. Set `FREE_SUBSCRIPTION_PRODUCT_ID` to the iTunes Connect _Product ID_ of your free subscription (e.g. `com.example.Baker.subscriptions.free`).
-8. (optional) Set `PURCHASE_CONFIRMATION_URL` to the URL where you want to receive the ping when a user subscribes to your app (see [[Subscription-pingback]]).
+5. Within Xcode, open file `settings.plist` inside the `Baker` folder.
+6. Set `newsstandManifestUrl` to the full `shelf.json` URL (e.g. `http://example.com/baker/shelf.json`).
+7. Set `freeSubscriptionProductId` to the iTunes Connect _Product ID_ of your free subscription (e.g. `com.example.Baker.subscriptions.free`).
+8. (optional) Set `purchaseConfirmationUrl` to the URL where you want to receive the ping when a user subscribes to your app (see [[Subscription-pingback]]).
 
 ### OPTIONAL CUSTOMIZATION
 
-1. Within Xcode, open file `UIConstants.h` inside the `BakerShelf` folder.  
+1. Within Xcode, open file `settings.plist` inside the `Baker` folder.  
    There you can set many details about the shelf look and feel.  
    _Title color, info text color, button color, button text color, loading color and so on._
 3. Within Xcode, open file `Baker/Supporting Files/en.lproj/Localizable.strings`.  
