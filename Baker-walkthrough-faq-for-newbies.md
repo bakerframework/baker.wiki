@@ -1,1 +1,0 @@
-I want help on tutorials for iOS magazine creation
