@@ -14,6 +14,7 @@ To see your new localization, you need to run you project in iOS simulator and t
 
 * [French](https://gist.github.com/benoitchantre/5291434)
 * [Dutch](https://gist.github.com/bdgeyter/5460137)
+* [Spanish](https://gist.github.com/idiazroncero/b3b58ee586a2264d2746)
 
 Please note that these localizations may not be up to date with the default one (english). It is your responsibility as a developer using these localizations to make sure they are correct and they contain all the strings defined in the master [`Localizable.strings`](https://github.com/Simbul/baker/blob/master/Baker/en.lproj/Localizable.strings) file.
 
