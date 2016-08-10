@@ -6,13 +6,14 @@ Here's a small screenshot to make it more visual.
 
 And a more precise "how to":
 
-1. use "+" to create an entry.
-2. set it as Dictionary entry. 
-3. Type "NSAllowsArbitraryLoads" in its name (left); It becomes automatically "App Transport Security Settings" 
-4. use its "+" to add an item (in this dictionary).
-5. rename the "item" as "NSAllowsArbitraryLoads".
-6. select Boolean as its type of item.
-7. choose YES as value for this boolean stuff.
+1. open Baker-Info.plist
+2. use "+" to create an entry.
+3. set it as Dictionary entry. 
+4. Type "NSAllowsArbitraryLoads" in its name (left); It becomes automatically "App Transport Security Settings" 
+5. use its "+" to add an item (in this dictionary).
+6. rename the "item" as "NSAllowsArbitraryLoads".
+7. select Boolean as its type of item.
+8. choose YES as value for this boolean stuff.
 
 And it works!
 
