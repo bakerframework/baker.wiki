@@ -15,6 +15,7 @@ There are two different behaviors associated to internal links, based upon the t
 
 * **the file is a book page**: Baker will scroll the book to the linked page and load its content. If the linked page is the current page, Baker will reload the page content.  
 * **the file is not a book page**: Baker will load the content of the linked file inside the current page, replacing its content with the new one.
+* **the file is not a book page and doesn't have a way to return back to the book**, e.g. referenced PDF document: use "?referrer=Baker" query parameter (see external links below) to open it in the modal internal browser, that has "Back" link in the top bar.
 
 If an `#anchor` is specified, the content of the page will scroll down (or up) to the first element with an `id` or `name` attribute that matches the anchor.
 
