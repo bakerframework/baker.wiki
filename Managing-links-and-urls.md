@@ -5,13 +5,14 @@ Links in Baker can be divided in three distinct categories: **internal**, **exte
 
 ## Internal Links
 
-Internal links target a single HTML file inside the book folder, for example:
+Internal links target a single HTML/PDF file inside the book folder, for example:
 
 ```
 <a href="new-page.html#anchor">Link to new page</a>
+<a href="reference1.pdf?referrer=Baker">Link to PDF document</a>
 ```
 
-There are two different behaviors associated to internal links, based upon the type of the linked file:
+There are three different behaviors associated to internal links, based upon the type of the linked file:
 
 * **the file is a book page**: Baker will scroll the book to the linked page and load its content. If the linked page is the current page, Baker will reload the page content.  
 * **the file is not a book page**: Baker will load the content of the linked file inside the current page, replacing its content with the new one.
