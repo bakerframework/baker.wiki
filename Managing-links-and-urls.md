@@ -56,6 +56,14 @@ Baker supports the in-app sending of mails using mailto-links like the following
 When one of these links is clicked, the app will open a modal sheet showing the standard iOS mail composer window.
 
 
+
+&nbsp;
+
+## Book links (4.3)
+https://github.com/bakerframework/baker/issues/548
+
+
+
 &nbsp;
 
 ## Book links (3.2 and below only)
