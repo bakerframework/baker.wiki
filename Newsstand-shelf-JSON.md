@@ -49,7 +49,7 @@ The URL pointing to the HPub file containing the issue. Baker will retrieve the 
 A short text that will be displayed below the title, in the shelf. It may be used to provide a summary of the content of an issue.
  * **product_id** ( _string_, optional):  
 The product ID for a paid-for issue (from iTunes Connect).
- * ** categories** ( _string_, optional):  
+ * **categories** ( _string_, optional):  
 Categories for the issue to be filtered by in the shelf view. More info is here:
 https://github.com/bakerframework/baker/pull/352
 
