@@ -23,7 +23,8 @@ To point Baker to the JSON file, set the `NEWSSTAND_MANIFEST_URL` constant in `C
     "info": "An exciting remake of the original, with added mint!",
     "date": "2010-10-10 10:10:10",
     "cover": "http://bakerframework.com/newsstand-books/a-study-in-green.png",
-    "url": "http://bakerframework.com/newsstand-books/a-study-in-green.hpub"
+    "url": "http://bakerframework.com/newsstand-books/a-study-in-green.hpub",
+    "categories": ["Remakes", "Fantasy", "Horror", "Free"]
   }
   
   ...
